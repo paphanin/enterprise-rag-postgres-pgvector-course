@@ -147,12 +147,6 @@ Validate Python syntax:
 python -m compileall app tests
 ```
 
-## Course assets
-
-- `slides/enterprise-rag-course.pptx`
-- `slides/video-script.txt`
-- [Instructor guide](docs/instructor-guide.md)
-
 ## Contributing
 
 Issues and pull requests that improve correctness, accessibility, examples, or database safety are welcome. Read [CONTRIBUTING.md](CONTRIBUTING.md) first.
