@@ -2,8 +2,6 @@
 
 A runnable educational project that explains how an enterprise retrieval-augmented generation (RAG) system stores documents, chunks, metadata, and vectors—and how it stays correct under failures and concurrent traffic.
 
-The repository accompanies a 19-slide lesson, but it is designed to stand on its own.
-
 ![Course cover](assets/course-cover.png)
 
 ## What you will learn
