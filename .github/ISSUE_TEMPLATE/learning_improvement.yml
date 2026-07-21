@@ -1,0 +1,18 @@
+name: Learning improvement
+description: Suggest a clearer explanation, example, or exercise.
+title: "[Learning]: "
+labels: [documentation]
+body:
+  - type: textarea
+    id: confusion
+    attributes:
+      label: What is difficult to understand?
+    validations:
+      required: true
+  - type: textarea
+    id: improvement
+    attributes:
+      label: Suggested improvement
+      description: Explain how the change would help learners.
+    validations:
+      required: true

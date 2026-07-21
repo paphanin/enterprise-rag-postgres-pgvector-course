@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If this course helps your teaching or research, please cite it using this metadata."
+title: "Enterprise RAG with PostgreSQL, pgvector, and Docker"
+type: software
+authors:
+  - family-names: Amnuaikitwanit
+    given-names: Paphanin
+year: 2026
+license: MIT
+abstract: >-
+  A runnable educational course explaining normalized RAG storage,
+  transactional ingestion, vector retrieval, tenant isolation, and
+  connection pooling with PostgreSQL and pgvector.
+keywords:
+  - retrieval-augmented generation
+  - PostgreSQL
+  - pgvector
+  - Docker
+  - education

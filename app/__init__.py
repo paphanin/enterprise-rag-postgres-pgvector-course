@@ -1,0 +1,1 @@
+"""Educational enterprise RAG application."""

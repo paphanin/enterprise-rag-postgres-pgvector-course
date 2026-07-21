@@ -1,0 +1,56 @@
+SLIDE 1
+We will turn the basic Docker and pgvector demo into a production-minded RAG system for an internal company assistant. The example searches policies, maintenance manuals, and support tickets while respecting tenant and document permissions. We will separate ingestion from retrieval, combine keyword and vector search, and cover the operational controls that make the database dependable.
+
+SLIDE 2
+RAG has two paths. Offline ingestion reads source systems, cleans documents, creates chunks and embeddings, then writes them to PostgreSQL. Online retrieval accepts a question, enforces authorization filters, runs hybrid retrieval, optionally reranks results, and sends only selected context to the language model. Production quality depends more on this complete pipeline than on choosing a vector database alone.
+
+SLIDE 3
+Compose gives developers and CI the same topology: PostgreSQL with pgvector plus a connection pooler. A health check prevents dependent services from racing the database. Keep credentials in an uncommitted environment file for local work. In production, Compose is not the high-availability plan. Use a managed PostgreSQL service or a mature operator, private networking, TLS, secret management, automated backups, and multi-zone failover.
+
+SLIDE 4
+The row should represent the chunk you will retrieve, not merely an embedding. Tenant ID supports isolation. Document ID lets answers cite their source and lets deletion remove all derived chunks. A content hash prevents duplicate ingestion. Embedding model records vector lineage because changing models usually requires re-embedding. Keep original binaries in object storage, while PostgreSQL stores searchable text and provenance.
+
+SLIDE 5
+Ingestion should survive restarts and repeated events. Detect source changes with checksums. Preserve headings and access-control metadata during parsing. Chunk along document structure rather than arbitrary character counts. Batch embedding calls, retry transient failures, and send permanent failures to a dead-letter queue. Upsert by tenant, document, and content hash so rerunning a job is safe. Commit one document version atomically, then mark it searchable.
+
+SLIDE 6
+For shared tables, PostgreSQL row-level security provides defense in depth. The API authenticates the user, resolves their tenant and permissions, then sets transaction-local security context before querying. Force row-level security so even the table owner does not accidentally bypass it in normal use. Use a restricted application role rather than a superuser. Document-level ACLs can be added through metadata or a separate grants table.
+
+SLIDE 7
+Vector retrieval is strong for paraphrases, while PostgreSQL full-text search catches product codes, exact terminology, and names. This query retrieves candidates from both and fuses their ranks with reciprocal rank fusion. In a production API, retrieve a wider candidate set, apply authorization and metadata filters, optionally rerank with a dedicated model, and send only the best diverse chunks to the language model.
+
+SLIDE 8
+Start with exact scans as the correctness baseline. Add HNSW when corpus size or latency requires approximate search. HNSW usually gives a strong query-speed and recall trade-off, but costs memory and build time. Filtering can reduce approximate-search recall because filters may be applied after index scanning; pgvector supports iterative scans, and heavy tenants may benefit from partitioning or separate tables. Always benchmark recall at k and tail latency with representative filters.
+
+SLIDE 9
+Expose retrieval through a service rather than letting the language model query the database freely. The service embeds the question, opens a pooled connection, sets security context, runs parameterized SQL with a timeout, reranks candidates, and returns text plus stable citation IDs. Bound top k and context size. Record the model, query, filters, retrieved chunks, distances, latency, and final feedback for evaluation without logging sensitive content unnecessarily.
+
+SLIDE 10
+PgBouncer controls database connection pressure from many API replicas and workers. Monitor PostgreSQL activity, I/O, index usage, replication lag, vacuum health, ingestion queues, and retrieval latency. Application metrics must include answer-grounding and retrieval recall, not only uptime. Use streaming replicas and automated failover where required. Enable point-in-time recovery and run restore drills; an untested backup is only a hope.
+
+SLIDE 11
+Build a golden evaluation set from real questions, expected source documents, and permission boundaries. Measure recall at k, ranking quality, latency percentiles, errors, and cost. Add explicit tests proving that one tenant cannot retrieve another tenant's chunks. Treat embedding-model changes, chunking changes, schema changes, and index changes as releases: run offline evaluation, canary traffic, compare results, then expand or roll back.
+
+SLIDE 12
+The earlier slides showed the complete architecture. The next section slows down and explains five database concepts that reviewers commonly test: why documents and chunks are separate, how their keys connect, what rollback protects, how vectors are created and compared, and why concurrency requires a pool.
+
+SLIDE 13
+A document is the source object: one policy PDF, wiki page, or ticket thread. A chunk is a smaller retrievable passage derived from that document. They belong in separate tables because their lifecycles and cardinalities differ. One document can have many chunks. Keeping document-level fields in the documents table avoids repeating the source URI, title, version, and ingestion status hundreds of times. It also lets us update document metadata once.
+
+SLIDE 14
+The document primary key uniquely identifies a source record. The chunk primary key uniquely identifies one passage. The chunk's document ID is a foreign key, so PostgreSQL rejects orphan chunks that point to no document. The unique document ID plus chunk index prevents duplicate positions. With ON DELETE CASCADE, deleting a document also deletes its derived chunks. In regulated environments, you may use soft deletion and retention workflows instead of an immediate cascade.
+
+SLIDE 15
+Imagine ingesting a manual that becomes one hundred chunks. We begin a transaction, insert the document as ingesting, insert every chunk, then mark it ready and commit. If chunk sixty-three fails, rollback reverses the earlier writes from that transaction. Without rollback, the database might contain a document and only sixty-two chunks, producing incomplete retrieval. A transaction protects atomicity: all related changes become durable together, or none do.
+
+SLIDE 16
+An embedding model converts content into an ordered list of numbers. The dimensions do not individually mean simple labels; together, their geometric position captures patterns learned by the model. pgvector stores that list in a vector column. At query time, the same embedding model converts the question into another vector. The cosine-distance operator compares direction, and ordering by the smallest distance returns the nearest rows.
+
+SLIDE 17
+This distinction matters: pgvector is not an AI model. It does not turn text into numbers. Your application calls an embedding model—either an external API or a locally hosted model—then inserts the returned vector into PostgreSQL. When searching, the application embeds the question using the same compatible model. If document and query vectors come from incompatible models or dimensions, the distances are not meaningful.
+
+SLIDE 18
+Web users are not the same as database connections. If five hundred simultaneous requests each open a new database connection, PostgreSQL spends memory and CPU managing sessions and may hit its connection limit. PgBouncer keeps a smaller bounded set of server connections. Requests briefly borrow one for a transaction and return it. Extra requests wait instead of overwhelming the database. Pool size must be measured against query duration, API concurrency, and database capacity.
+
+SLIDE 19
+The local demo remains useful, but production adds normalized document and chunk records, foreign keys, transactional ingestion, explicit embedding generation, hybrid retrieval, security, pooling, evaluation, high availability, and recovery. The final principle is to retrieve complete authorized evidence while protecting the system when ingestion or traffic fails.
