@@ -1,10 +1,11 @@
-.PHONY: test check up seed search down clean
+PYTHON ?= python3
+.PHONY: test check up seed search down clean integration recovery smoke smoke-phase1 eval-fixture eval-real load preflight bench-phase1 demo-up demo-down
 
 test:
-	python -m unittest discover -s tests -v
+	$(PYTHON) -m unittest discover -s tests -v
 
 check: test
-	python -m compileall app tests
+	$(PYTHON) -m compileall -q app tests bench scripts
 	docker compose config --quiet
 
 up:
@@ -21,3 +22,24 @@ down:
 
 clean:
 	docker compose down -v
+
+integration smoke smoke-phase1:
+	$(PYTHON) tests/integration/stack.py --suite integration
+
+recovery:
+	$(PYTHON) tests/integration/stack.py --suite all
+
+preflight:
+	$(PYTHON) -m bench.phase1 --preflight
+
+eval-fixture:
+	$(PYTHON) -m unittest discover -s tests -p test_quality.py -v
+
+bench-phase1 eval-real load:
+	$(PYTHON) -m bench.phase1
+
+demo-up:
+	$(PYTHON) scripts/demo.py up
+
+demo-down:
+	$(PYTHON) scripts/demo.py down

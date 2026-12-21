@@ -1,6 +1,7 @@
 from uuid import UUID
 
-from app.ingestion import ChunkInput, ingest_document
+from app.db import ingest_connection
+from app.ingestion import ChunkInput, prepare, publish
 
 
 DEMO_TENANT = UUID("00000000-0000-0000-0000-000000000001")
@@ -43,28 +44,12 @@ SAMPLE_DOCUMENTS = (
 )
 
 
-def seed(connection, embedding_provider) -> None:
-    for source_uri, title, chunks in SAMPLE_DOCUMENTS:
-        with connection.transaction():
-            connection.execute(
-                "SELECT set_config('app.tenant_id', %s, true)",
-                (str(DEMO_TENANT),),
-            )
-            exists = connection.execute(
-                """
-                SELECT 1 FROM documents
-                WHERE tenant_id = %s AND source_uri = %s AND version = 1
-                """,
-                (DEMO_TENANT, source_uri),
-            ).fetchone()
-        if exists:
-            continue
-        ingest_document(
-            connection,
-            embedding_provider,
-            tenant_id=DEMO_TENANT,
-            source_uri=source_uri,
-            title=title,
-            version=1,
-            chunks=chunks,
+def seed(embedding_provider) -> None:
+    documents = [
+        prepare(embedding_provider, source_uri=uri, title=title, chunks=chunks)
+        for uri, title, chunks in SAMPLE_DOCUMENTS
+    ]
+    with ingest_connection() as connection:
+        publish(
+            connection, tenant_id=DEMO_TENANT, model=embedding_provider.name, documents=documents
         )

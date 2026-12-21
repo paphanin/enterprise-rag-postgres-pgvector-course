@@ -1,0 +1,55 @@
+# Load only with compose.yaml. scripts/demo.py creates private, per-installation credentials.
+services:
+  postgres:
+    environment:
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?Missing bootstrap password}
+    restart: unless-stopped
+    mem_limit: 1536m
+    cpus: 1.0
+  migrate:
+    environment:
+      SEARCH_PASSWORD: ${SEARCH_PASSWORD:?Missing search password}
+      INGEST_PASSWORD: ${INGEST_PASSWORD:?Missing ingest password}
+    command:
+      - sh
+      - -ec
+      - |
+        for key in "$$PGPASSWORD" "$$SEARCH_PASSWORD" "$$INGEST_PASSWORD"; do
+          case "$$key" in local_*|example*|*[!a-zA-Z0-9_-]*) exit 1;; esac
+          test "$${#key}" -ge 32
+        done
+        test "$$PGPASSWORD" != "$$SEARCH_PASSWORD"
+        test "$$PGPASSWORD" != "$$INGEST_PASSWORD"
+        test "$$SEARCH_PASSWORD" != "$$INGEST_PASSWORD"
+        exec sh /course/db/migrate.sh
+  api:
+    build: !reset null
+    image: ${API_IMAGE:?Missing application image}
+    environment:
+      APP_MODE: deployed
+      INGEST_URL: !reset null
+      TENANT_TOKENS: ${TENANT_TOKENS:?Missing token mapping}
+      METRICS_TOKEN: ${METRICS_TOKEN:?Missing metrics token}
+    restart: unless-stopped
+    read_only: true
+    tmpfs: ["/tmp:size=32m,mode=1777"]
+    cap_drop: [ALL]
+    security_opt: ["no-new-privileges:true"]
+    pids_limit: 100
+    mem_limit: 1024m
+    cpus: 1.0
+    logging:
+      driver: local
+      options:
+        max-size: "5m"
+        max-file: "3"
+  ingest:
+    profiles: [admin]
+    image: ${API_IMAGE:?Missing application image}
+    pull_policy: never
+    environment:
+      APP_MODE: teaching
+      INGEST_URL: postgresql://rag_ingest:${INGEST_PASSWORD:?Missing ingest password}@postgres:5432/${POSTGRES_DB:-rag}
+    command: ["python", "-m", "app.cli", "seed"]
+    read_only: true
+    cap_drop: [ALL]

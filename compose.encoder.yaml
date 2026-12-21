@@ -1,0 +1,29 @@
+# Explicit local benchmark profile. Mount one verified, read-only model cache.
+services:
+  api:
+    build:
+      context: .
+      dockerfile: Dockerfile.encoder
+    image: ${ENCODER_IMAGE:-rag5090-encoder:local}
+    ports: !override
+      - "127.0.0.1::8000"
+    volumes:
+      - type: bind
+        source: ${MODEL_CACHE_PATH:?Set MODEL_CACHE_PATH to your verified cache}
+        target: /models
+        read_only: true
+    environment:
+      EMBEDDING_PROVIDER: e5
+      EMBEDDING_DEVICE: cpu
+      EMBEDDING_PRECISION: fp32
+      ENCODER_THREADS: 4
+      OMP_NUM_THREADS: 4
+      MKL_NUM_THREADS: 4
+      OPENBLAS_NUM_THREADS: 1
+      NVIDIA_VISIBLE_DEVICES: void
+      BENCH_TIMINGS: 1
+    logging:
+      driver: local
+      options:
+        max-size: 8m
+        max-file: "2"

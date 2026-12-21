@@ -1,33 +1,56 @@
+x-database-image: &database pgvector/pgvector:0.8.2-pg17-bookworm@sha256:feb68f4f15446397d8cac7f4fe48fe4586de83160d1fc48b46283312d1a33966
+
 services:
   postgres:
-    image: pgvector/pgvector:pg17
+    image: *database
     environment:
       POSTGRES_DB: ${POSTGRES_DB:-rag}
       POSTGRES_USER: ${POSTGRES_USER:-rag_app}
       POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-local_development_only}
-    ports:
-      - "5432:5432"
     volumes:
       - pgdata:/var/lib/postgresql/data
       - ./db/init:/docker-entrypoint-initdb.d:ro
     healthcheck:
-      test: ["CMD-SHELL", "pg_isready -U ${POSTGRES_USER:-rag_app} -d ${POSTGRES_DB:-rag}"]
-      interval: 5s
+      # The temporary initdb server listens only on a Unix socket.
+      test: ["CMD-SHELL", "pg_isready -h 127.0.0.1 -U $$POSTGRES_USER -d $$POSTGRES_DB"]
+      interval: 1s
       timeout: 3s
-      retries: 20
+      retries: 60
 
-  api:
-    build: .
-    environment:
-      DATABASE_URL: ${DATABASE_URL:-postgresql://rag_app:local_development_only@postgres:5432/rag}
-      DB_POOL_MIN_SIZE: ${DB_POOL_MIN_SIZE:-2}
-      DB_POOL_MAX_SIZE: ${DB_POOL_MAX_SIZE:-10}
-      DB_STATEMENT_TIMEOUT_MS: ${DB_STATEMENT_TIMEOUT_MS:-1500}
-    ports:
-      - "8000:8000"
+  migrate:
+    image: *database
     depends_on:
       postgres:
         condition: service_healthy
+    volumes:
+      - ./db:/course/db:ro
+    environment:
+      PGHOST: postgres
+      PGUSER: ${POSTGRES_USER:-rag_app}
+      PGDATABASE: ${POSTGRES_DB:-rag}
+      PGPASSWORD: ${POSTGRES_PASSWORD:-local_development_only}
+      SEARCH_PASSWORD: ${SEARCH_PASSWORD:-local_search_only}
+      INGEST_PASSWORD: ${INGEST_PASSWORD:-local_ingest_only}
+    command: ["sh", "/course/db/migrate.sh"]
+
+  api:
+    build: .
+    image: ${API_IMAGE:-${COMPOSE_PROJECT_NAME}-api}
+    pull_policy: never
+    environment:
+      APP_MODE: teaching
+      DATABASE_URL: postgresql://rag_search:${SEARCH_PASSWORD:-local_search_only}@postgres:5432/${POSTGRES_DB:-rag}
+      INGEST_URL: postgresql://rag_ingest:${INGEST_PASSWORD:-local_ingest_only}@postgres:5432/${POSTGRES_DB:-rag}
+      DB_POOL_MIN_SIZE: ${DB_POOL_MIN_SIZE:-2}
+      DB_POOL_MAX_SIZE: ${DB_POOL_MAX_SIZE:-10}
+      DB_STATEMENT_TIMEOUT_MS: ${DB_STATEMENT_TIMEOUT_MS:-1500}
+      METRICS_TOKEN: ${METRICS_TOKEN:-}
+    ports:
+      - "127.0.0.1:${API_PORT:-8000}:8000"
+    depends_on:
+      migrate:
+        condition: service_completed_successfully
+    stop_grace_period: 15s
 
 volumes:
   pgdata:

@@ -1,0 +1,14 @@
+services:
+  api:
+    environment:
+      NVIDIA_VISIBLE_DEVICES: "0"
+      EMBEDDING_DEVICE: cuda
+      EMBEDDING_PRECISION: ${ENCODER_PRECISION:-fp32}
+      QUERY_BATCH: ${QUERY_BATCH:-1}
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              count: 1
+              capabilities: [gpu]

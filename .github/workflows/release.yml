@@ -1,0 +1,78 @@
+name: Manual private CPU release
+
+on: workflow_dispatch
+
+permissions:
+  contents: read
+
+concurrency:
+  group: private-cpu-deployment
+  cancel-in-progress: false
+
+jobs:
+  verify:
+    if: github.repository == 'paphanin/enterprise-rag-postgres-pgvector-course' && github.ref == 'refs/heads/main' && github.ref_protected
+    uses: ./.github/workflows/ci.yml
+
+  publish:
+    needs: verify
+    environment: package-approval
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    permissions:
+      packages: write
+      contents: read
+    outputs:
+      image: ${{ steps.push.outputs.image }}
+    steps:
+      - uses: actions/download-artifact@70fc10c6e5e1ce46ad2ea6f2b72d43f7d47b13c3 # v8.0.0
+        with:
+          name: tested-${{ github.sha }}-${{ github.run_attempt }}
+      - name: Publish the verified image and capture its registry digest
+        id: push
+        env:
+          TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          set -euo pipefail
+          image="ghcr.io/${GITHUB_REPOSITORY,,}"
+          docker load -i tested.tar
+          docker tag "rag-ci:$GITHUB_SHA" "$image:$GITHUB_SHA"
+          export DOCKER_CONFIG="$(mktemp -d)"
+          trap 'docker logout ghcr.io' EXIT
+          printf '%s' "$TOKEN" | docker login ghcr.io --username "$GITHUB_ACTOR" --password-stdin
+          docker push "$image:$GITHUB_SHA"
+          ref="$(docker image inspect "$image:$GITHUB_SHA" --format '{{range .RepoDigests}}{{println .}}{{end}}' | grep -F "$image@sha256:")"
+          [[ "$ref" =~ ^ghcr.io/[a-z0-9_./-]+@sha256:[0-9a-f]{64}$ ]]
+          echo "image=$ref" >> "$GITHUB_OUTPUT"
+
+  deploy:
+    needs: publish
+    environment: private-demo
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd # v6.0.2
+        with:
+          ref: ${{ github.sha }}
+          persist-credentials: false
+      - name: Verify migrations, switch by digest and roll back on failed smoke
+        env:
+          DESTINATION: ${{ secrets.DEPLOY_USER_AT_HOST }}
+          HOST_KEYS: ${{ secrets.DEPLOY_KNOWN_HOSTS }}
+          SSH_KEY: ${{ secrets.DEPLOY_PRIVATE_KEY }}
+          IMAGE: ${{ needs.publish.outputs.image }}
+        run: |
+          set -euo pipefail
+          umask 077
+          [[ "$DESTINATION" =~ ^[a-z_][a-z0-9_-]*@[a-zA-Z0-9.-]+$ ]]
+          [[ "$IMAGE" =~ ^ghcr.io/[a-z0-9_./-]+@sha256:[0-9a-f]{64}$ ]]
+          keydir="$(mktemp -d)"
+          trap 'rm -f "$keydir/key" "$keydir/known_hosts"' EXIT
+          printf '%s\n' "$SSH_KEY" > "$keydir/key"
+          printf '%s\n' "$HOST_KEYS" > "$keydir/known_hosts"
+          git archive "$GITHUB_SHA" compose.yaml compose.deploy.yaml db scripts/demo.py |
+            ssh -o StrictHostKeyChecking=yes -o BatchMode=yes -o ConnectTimeout=15 \
+              -o UserKnownHostsFile="$keydir/known_hosts" -i "$keydir/key" "$DESTINATION" \
+              "set -eu; umask 077; mkdir -p rag-course/$GITHUB_SHA; cd rag-course/$GITHUB_SHA; tar -xf -; python3 scripts/demo.py release --image '$IMAGE'"

@@ -147,6 +147,32 @@ Validate Python syntax:
 python -m compileall app tests
 ```
 
+## Building and Benchmarking a Reliable Multilingual RAG System on a Single GPU
+
+See the [benchmark runbook](docs/benchmark.md) for the exact model cache,
+device preflight, measurement protocol, monitoring queries and teardown.
+The [storage guide](docs/storage.md) covers upgrades from the original data volume.
+Use the [private single-host demo](docs/operations.md) for authenticated search.
+Hosting is optional and the [cost ledger](docs/costs.md) contains projections.
+
+Run from the repository root with Python 3.12 and Docker Compose. In WSL with
+Docker Desktop integration disabled, append `PYTHON=python.exe` to make calls.
+The default course and CI stay offline with respect to model downloads.
+
+| Command | Scope |
+| --- | --- |
+| `make test` or `make eval-fixture` | Unit checks or the synthetic evaluation fixture |
+| `make smoke-phase1` or `make integration` | Fresh disposable DB, upgrade, CLI, HTTP, isolation, metrics and short C=5 smoke |
+| `make recovery` | Also exercise outages, saturation, rollback and a fresh restore |
+| `make preflight` | Host inventory |
+| `make bench-phase1` | Full real CPU/GPU indexing, retrieval quality and paired HTTP runs. `make load` and `make eval-real` run this same complete experiment |
+| `make demo-up` and `make demo-down` | Start or stop the private CPU teaching demo |
+
+A benchmark requires a clean local commit. Its unique directory under
+`reports/rtx5090/phase-1/` includes the source revision, input hashes, test results,
+compressed per-request data, frozen index, quality tables, report and decision.
+Only verified, passing selections can be used as baselines.
+
 ## Contributing
 
 Issues and pull requests that improve correctness, accessibility, examples, or database safety are welcome. Read [CONTRIBUTING.md](CONTRIBUTING.md) first.
