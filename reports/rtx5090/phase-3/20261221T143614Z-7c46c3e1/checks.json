@@ -1,0 +1,17 @@
+{
+  "cli": true,
+  "complete_service": true,
+  "frozen_prompts": true,
+  "generator_off": true,
+  "generator_only": true,
+  "heldout_control": true,
+  "integration": true,
+  "matched_delivery": true,
+  "prior_sweeps": true,
+  "recovery": true,
+  "restored": true,
+  "retained_index": true,
+  "source": true,
+  "unit": true,
+  "unloaded": true
+}

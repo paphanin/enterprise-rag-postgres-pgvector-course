@@ -1,0 +1,31 @@
+{
+  "container_ram": "3.665GiB / 30.16GiB",
+  "device_delta_mib": 12799,
+  "free_after_mib": 16802,
+  "free_before_mib": 29601,
+  "sanity": [
+    {
+      "answer": "blue [abcdefabcdef]",
+      "finish_reason": "stop",
+      "usage": {
+        "completion_tokens": 6,
+        "prompt_tokens": 157,
+        "total_tokens": 163
+      }
+    },
+    {
+      "answer": "\u0e2a\u0e35\u0e1f\u0e49\u0e32 [abcdefabcdef]",
+      "finish_reason": "stop",
+      "usage": {
+        "completion_tokens": 9,
+        "prompt_tokens": 165,
+        "total_tokens": 174
+      }
+    }
+  ],
+  "sequences": 10,
+  "startup_s": 102.20512320008129,
+  "through_warm_s": 136.2027584000025,
+  "version": "0.30.0",
+  "weights_gib_reported": 7.64
+}

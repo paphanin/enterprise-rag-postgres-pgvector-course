@@ -1,0 +1,23 @@
+{
+  "suite": "integration",
+  "project": "ragcheck-4bfc56372c3874fe76b6",
+  "passed": true,
+  "timer": "perf_counter",
+  "source_command": "python tests/integration/stack.py --suite integration",
+  "image_id": "sha256:45f40959a407b41976b92d0b1769b1889f8192cc186d96b9231c1d1c42e6182a",
+  "stage": "complete",
+  "upgrade_preserved_data": true,
+  "cli_and_repeat_seed": true,
+  "storage": true,
+  "contract": true,
+  "smoke": {
+    "clients": 5,
+    "validated": 40,
+    "peak_callers": 5,
+    "failures": 0,
+    "leaks": 0,
+    "pool_max": 1,
+    "timed_baseline": false
+  },
+  "private_metrics_and_log_redaction": true
+}

@@ -1,0 +1,48 @@
+{
+  "changes": [
+    {
+      "G0": "pending_review",
+      "G1": "wrong_evidence",
+      "id": "canoe-th",
+      "language": "th"
+    },
+    {
+      "G0": "pending_review",
+      "G1": "wrong_evidence",
+      "id": "dye-th",
+      "language": "th"
+    },
+    {
+      "G0": "false_abstention",
+      "G1": "supported",
+      "id": "lift-en",
+      "language": "en"
+    },
+    {
+      "G0": "pending_review",
+      "G1": "supported",
+      "id": "chess-senior-en",
+      "language": "en"
+    },
+    {
+      "G0": "supported",
+      "G1": "pending_review",
+      "id": "sail-en",
+      "language": "en"
+    },
+    {
+      "G0": "false_abstention",
+      "G1": "pending_review",
+      "id": "cloud-en",
+      "language": "en"
+    },
+    {
+      "G0": "supported",
+      "G1": "false_abstention",
+      "id": "bamboo-th",
+      "language": "th"
+    }
+  ],
+  "delta_abstention_rate": 0.0,
+  "delta_supported_accuracy": 0.0
+}

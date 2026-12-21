@@ -1,0 +1,151 @@
+{
+  "arm": "G0",
+  "c5": {
+    "G0": {
+      "output_tokens_s": 228.42638482690379,
+      "p95_ms": 622.9809,
+      "peak_board_mib": 16614.0,
+      "ttft_ms": 139.7825,
+      "valid_p95_ms": 623.8935,
+      "validated_s": 15.546740063801277,
+      "wh_per_1000": 7.594498219093164
+    },
+    "G1": {
+      "output_tokens_s": 177.0727494370312,
+      "p95_ms": 872.1634,
+      "peak_board_mib": 17897.0,
+      "ttft_ms": 285.3561,
+      "valid_p95_ms": 880.3891,
+      "validated_s": 9.544535465945714,
+      "wh_per_1000": 12.10400151664731
+    }
+  },
+  "changes": [
+    {
+      "G0": "pending_review",
+      "G1": "wrong_evidence",
+      "id": "canoe-th",
+      "language": "th"
+    },
+    {
+      "G0": "pending_review",
+      "G1": "wrong_evidence",
+      "id": "dye-th",
+      "language": "th"
+    },
+    {
+      "G0": "false_abstention",
+      "G1": "supported",
+      "id": "lift-en",
+      "language": "en"
+    },
+    {
+      "G0": "pending_review",
+      "G1": "supported",
+      "id": "chess-senior-en",
+      "language": "en"
+    },
+    {
+      "G0": "supported",
+      "G1": "pending_review",
+      "id": "sail-en",
+      "language": "en"
+    },
+    {
+      "G0": "false_abstention",
+      "G1": "pending_review",
+      "id": "cloud-en",
+      "language": "en"
+    },
+    {
+      "G0": "supported",
+      "G1": "false_abstention",
+      "id": "bamboo-th",
+      "language": "th"
+    }
+  ],
+  "delta_abstention_rate": 0.0,
+  "delta_supported_accuracy": 0.0,
+  "median_p95_delta_ms": 265.5561,
+  "median_p95_ratio": 1.4262668406045835,
+  "median_validated_delta_s": -6.002204597855563,
+  "pairs": [
+    {
+      "concurrency": 5,
+      "output_delta_s": -49.868070693567205,
+      "p95_delta_ms": 265.5561,
+      "p95_ratio": 1.4262668406045835,
+      "rep": 1,
+      "validated_delta_s": -5.918242888594666
+    },
+    {
+      "concurrency": 5,
+      "output_delta_s": -51.894540432739944,
+      "p95_delta_ms": 169.50080000000003,
+      "p95_ratio": 1.2545125844242038,
+      "rep": 2,
+      "validated_delta_s": -6.024459743155168
+    },
+    {
+      "concurrency": 5,
+      "output_delta_s": -51.35363538987258,
+      "p95_delta_ms": 275.0114,
+      "p95_ratio": 1.4605383553936016,
+      "rep": 3,
+      "validated_delta_s": -6.002204597855563
+    },
+    {
+      "concurrency": 1,
+      "output_delta_s": -4.854318425704577,
+      "p95_delta_ms": 78.25329999999997,
+      "p95_ratio": 1.1942526960888962,
+      "rep": 1,
+      "validated_delta_s": -1.2190919331650334
+    },
+    {
+      "concurrency": 1,
+      "output_delta_s": -4.171226549810825,
+      "p95_delta_ms": 147.58840000000004,
+      "p95_ratio": 1.3593256223200627,
+      "rep": 2,
+      "validated_delta_s": -1.2127017222028758
+    },
+    {
+      "concurrency": 1,
+      "output_delta_s": -5.498486042621437,
+      "p95_delta_ms": 104.53129999999999,
+      "p95_ratio": 1.2696684200614505,
+      "rep": 3,
+      "validated_delta_s": -1.3098906250017195
+    },
+    {
+      "concurrency": 10,
+      "output_delta_s": -103.97726097871904,
+      "p95_delta_ms": 508.65499999999986,
+      "p95_ratio": 1.663968785615443,
+      "rep": 1,
+      "validated_delta_s": -10.290173382314642
+    },
+    {
+      "concurrency": 10,
+      "output_delta_s": -106.66732301560734,
+      "p95_delta_ms": 497.10990000000004,
+      "p95_ratio": 1.6184168867864321,
+      "rep": 2,
+      "validated_delta_s": -10.438956285354905
+    },
+    {
+      "concurrency": 10,
+      "output_delta_s": -106.15245366310899,
+      "p95_delta_ms": 531.1030999999999,
+      "p95_ratio": 1.696982677109141,
+      "rep": 3,
+      "validated_delta_s": -10.43411160950264
+    }
+  ],
+  "reason": "Quality tied and G0 had equal or lower paired terminal p95.",
+  "reliable": {
+    "G0": true,
+    "G1": true
+  }
+}
