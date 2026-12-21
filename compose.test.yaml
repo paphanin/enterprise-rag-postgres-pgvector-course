@@ -1,0 +1,13 @@
+# Always use a unique project name. Only tests/integration/stack.py removes its own volumes.
+services:
+  api:
+    ports: !override
+      - "127.0.0.1::8000"
+    environment:
+      DB_POOL_MIN_SIZE: 1
+      DB_POOL_MAX_SIZE: 1
+      POOL_TIMEOUT_MS: 200
+      DB_STATEMENT_TIMEOUT_MS: 800
+      EMBEDDING_TIMEOUT_MS: 500
+      REQUEST_TIMEOUT_MS: 2200
+      TEST_EMBEDDING_DELAY_MS: ${TEST_EMBEDDING_DELAY_MS:-0}

@@ -1,0 +1,101 @@
+{
+  "suite": "all",
+  "project": "ragcheck-d25c3639dd439b19674a",
+  "passed": true,
+  "timer": "perf_counter",
+  "source_command": "python tests/integration/stack.py --suite all",
+  "stage": "complete",
+  "image_id": "sha256:32b8bf730a60074ed6b176adceaa1636aee7de17566aa765c49041456a3f508f",
+  "upgrade_preserved_data": true,
+  "cli_and_repeat_seed": true,
+  "storage": true,
+  "contract": true,
+  "smoke": {
+    "clients": 5,
+    "validated": 40,
+    "peak_callers": 5,
+    "failures": 0,
+    "leaks": 0,
+    "pool_max": 1,
+    "timed_baseline": false
+  },
+  "private_metrics_and_log_redaction": true,
+  "transient_disconnect_retried_once": true,
+  "blocked_sql_and_pool": {
+    "requests": [
+      {
+        "status": 503,
+        "ms": 230.18
+      },
+      {
+        "status": 503,
+        "ms": 230.33
+      },
+      {
+        "status": 503,
+        "ms": 230.06
+      },
+      {
+        "status": 504,
+        "ms": 831.01
+      },
+      {
+        "status": 503,
+        "ms": 230.77
+      }
+    ],
+    "failed": 5,
+    "ready_ms": 14.76,
+    "first_search_ms": 19.38,
+    "failed_search_probes": [],
+    "post_recovery_isolation_and_pool": true
+  },
+  "db_restart": {
+    "requests": [
+      {
+        "status": 503,
+        "ms": 203.76
+      }
+    ],
+    "failed": 1,
+    "ready_ms": 4951.67,
+    "first_search_ms": 4958.42,
+    "failed_search_probes": [],
+    "post_recovery_isolation_and_pool": true
+  },
+  "embedding_timeout": {
+    "requests": [
+      {
+        "status": 504,
+        "ms": 522.83
+      }
+    ],
+    "failed": 1,
+    "ready_ms": 6321.19,
+    "first_search_ms": 6338.72,
+    "failed_search_probes": [],
+    "post_recovery_isolation_and_pool": true
+  },
+  "cold_restart": {
+    "api_alive_before_db": true,
+    "ready_ms": 7895.99,
+    "first_search_ms": 7925.08,
+    "failed_search_probes": [],
+    "post_recovery_isolation_and_pool": true
+  },
+  "fresh_deploy_and_auth": true,
+  "post_smoke_sample": {
+    "api": {
+      "CPUPerc": "0.22%",
+      "MemUsage": "45.25MiB / 1GiB",
+      "PIDs": "7"
+    },
+    "postgres": {
+      "CPUPerc": "3.29%",
+      "MemUsage": "39.79MiB / 1.5GiB",
+      "PIDs": "8"
+    }
+  },
+  "restore_verified_bytes": 18257,
+  "failed_candidate_rolled_back": true
+}

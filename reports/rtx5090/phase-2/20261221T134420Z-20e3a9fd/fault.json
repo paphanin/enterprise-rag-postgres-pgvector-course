@@ -1,0 +1,38 @@
+[
+  {
+    "status": 200,
+    "timings": {
+      "batch": 1,
+      "embedding": 7.4789,
+      "fallback": 1,
+      "pool": 0.0188,
+      "queue": 2.1926,
+      "rerank_compute": 0.0201,
+      "rerank_queue": 0.1075,
+      "rerank_truncations": 0,
+      "serialization": 0.0281,
+      "sql": 6.9956,
+      "tokenizer": 0.3423,
+      "tokens": 20,
+      "truncations": 0
+    }
+  },
+  {
+    "status": 200,
+    "timings": {
+      "batch": 1,
+      "embedding": 5.2166,
+      "fallback": 0,
+      "pool": 0.0137,
+      "queue": 2.2214,
+      "rerank_compute": 17.3963,
+      "rerank_queue": 0.0731,
+      "rerank_truncations": 0,
+      "serialization": 0.0414,
+      "sql": 4.7492,
+      "tokenizer": 0.375,
+      "tokens": 20,
+      "truncations": 0
+    }
+  }
+]

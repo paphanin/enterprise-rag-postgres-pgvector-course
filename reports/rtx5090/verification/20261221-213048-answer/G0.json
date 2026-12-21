@@ -1,0 +1,155 @@
+{
+  "answers": [
+    {
+      "answer": "INSUFFICIENT_EVIDENCE",
+      "candidates": [
+        "73e3ae26-715d-52fe-8311-e53a395f8534",
+        "f7e8904f-5eea-536b-986e-8771738a4cc5",
+        "8c049ee9-450c-56db-ba8e-95662c6dc1d1",
+        "6b515dce-e6bd-5e35-8fb0-e3c575adddee",
+        "6a167db4-c52b-5717-ad7c-2a070bfcf257",
+        "34dd3097-fd09-5b8d-bad1-5a82089aea1d",
+        "89fa15c6-2d49-5418-91a3-2d7e105af5a3",
+        "d2f5c8a6-6f9f-5c6c-ba17-7a27d9fc2af0",
+        "021ca241-d1e9-55cb-a556-ff71217f7aef",
+        "4d5f5d28-5eaa-5b32-b2dc-9c9f171ed5e2"
+      ],
+      "citations": [],
+      "reason": null,
+      "retrieved": [
+        "73e3ae26-715d-52fe-8311-e53a395f8534",
+        "f7e8904f-5eea-536b-986e-8771738a4cc5",
+        "8c049ee9-450c-56db-ba8e-95662c6dc1d1",
+        "6b515dce-e6bd-5e35-8fb0-e3c575adddee",
+        "6a167db4-c52b-5717-ad7c-2a070bfcf257"
+      ],
+      "sources": {
+        "6a167db4c52b": "6a167db4-c52b-5717-ad7c-2a070bfcf257",
+        "6b515dcee6bd": "6b515dce-e6bd-5e35-8fb0-e3c575adddee",
+        "73e3ae26715d": "73e3ae26-715d-52fe-8311-e53a395f8534",
+        "8c049ee9450c": "8c049ee9-450c-56db-ba8e-95662c6dc1d1",
+        "f7e8904f5eea": "f7e8904f-5eea-536b-986e-8771738a4cc5"
+      },
+      "status": "abstained",
+      "support": "unverified",
+      "timings": {
+        "fallback": 0,
+        "generation_ttft_ms": 37.8279790020315,
+        "generator_dispatch_ms": 25.51941199635621,
+        "inter_chunk_ms": [
+          10.031562997028232,
+          9.261314000468701,
+          9.118728004978038,
+          9.125908996793441,
+          10.030317003838718
+        ],
+        "pack_ms": 6.958349993510637,
+        "queue_ms": 0.02701500488910824,
+        "rerank_compute_ms": 0.0,
+        "rerank_queue_ms": 0.0,
+        "rerank_truncations": 0,
+        "reranked": 0,
+        "retrieval_ms": 18.376758001977578,
+        "server_ttft_ms": 63.34739099838771,
+        "truncations": 0,
+        "validation_ms": 121.30693400104064
+      },
+      "usage": {
+        "completion_tokens": 7,
+        "prompt_tokens": 446
+      }
+    },
+    {
+      "answer": "Window 8",
+      "candidates": [
+        "4d5f5d28-5eaa-5b32-b2dc-9c9f171ed5e2",
+        "affdbef8-7d94-57f1-b6d7-65050f8ccb64",
+        "b759c91c-b7e5-569e-b1a4-0665239264d4",
+        "8d2f0e93-d572-5bf0-9bb2-c1b05fb7e006",
+        "2752a8ff-8f5b-5c53-8bc5-35e68dfdcf73",
+        "327dd20b-2671-5138-b08a-bd7c40492bf4",
+        "666bd2b1-512f-5f1f-aa22-24ee70ec3079",
+        "2a0dd212-b972-56c0-9367-a8ac664e2022",
+        "9ef63a1d-7da3-5690-b5ae-f9b29a54c6ac",
+        "fed8df33-47f3-58c4-a659-a2df52fb5c91"
+      ],
+      "citations": [
+        "4d5f5d285eaa"
+      ],
+      "reason": null,
+      "retrieved": [
+        "4d5f5d28-5eaa-5b32-b2dc-9c9f171ed5e2",
+        "affdbef8-7d94-57f1-b6d7-65050f8ccb64",
+        "b759c91c-b7e5-569e-b1a4-0665239264d4",
+        "8d2f0e93-d572-5bf0-9bb2-c1b05fb7e006",
+        "2752a8ff-8f5b-5c53-8bc5-35e68dfdcf73"
+      ],
+      "sources": {
+        "2752a8ff8f5b": "2752a8ff-8f5b-5c53-8bc5-35e68dfdcf73",
+        "4d5f5d285eaa": "4d5f5d28-5eaa-5b32-b2dc-9c9f171ed5e2",
+        "8d2f0e93d572": "8d2f0e93-d572-5bf0-9bb2-c1b05fb7e006",
+        "affdbef87d94": "affdbef8-7d94-57f1-b6d7-65050f8ccb64",
+        "b759c91cb7e5": "b759c91c-b7e5-569e-b1a4-0665239264d4"
+      },
+      "status": "answered",
+      "support": "unverified",
+      "timings": {
+        "fallback": 0,
+        "generation_ttft_ms": 35.949313001765404,
+        "generator_dispatch_ms": 15.662538993638009,
+        "inter_chunk_ms": [
+          8.65832200361183,
+          9.666155994636938,
+          9.268402005545795,
+          9.321628996985964,
+          9.117702997173183,
+          9.519017999991775,
+          9.30162700387882,
+          9.169400000246242,
+          9.479783002461772,
+          8.842889998049941,
+          9.205656999256462,
+          8.843481999065261,
+          9.264049003832042,
+          9.207294999214355,
+          9.052718996827025
+        ],
+        "pack_ms": 1.0917219988186844,
+        "queue_ms": 0.018872997316066176,
+        "rerank_compute_ms": 0.0,
+        "rerank_queue_ms": 0.0,
+        "rerank_truncations": 0,
+        "reranked": 0,
+        "retrieval_ms": 14.46413899975596,
+        "server_ttft_ms": 51.61185199540341,
+        "truncations": 0,
+        "validation_ms": 202.5313569974969
+      },
+      "usage": {
+        "completion_tokens": 17,
+        "prompt_tokens": 395
+      }
+    }
+  ],
+  "scheduler": {
+    "columns": [
+      "offset_s",
+      "running",
+      "waiting",
+      "kv_fraction"
+    ],
+    "interval_ms": 500,
+    "max_kv_fraction": null,
+    "max_running": null,
+    "max_waiting": null,
+    "mean_queue_ms": 0.014748999092262238,
+    "mean_queue_ms_count": 2.0,
+    "mean_tokens_per_engine_iteration": 36.041666666666664,
+    "mean_tokens_per_engine_iteration_count": 24.0,
+    "mean_ttft_ms": 33.72323513031006,
+    "mean_ttft_ms_count": 2.0,
+    "missing": 0,
+    "samples": [],
+    "window": "includes warmup and drain"
+  }
+}

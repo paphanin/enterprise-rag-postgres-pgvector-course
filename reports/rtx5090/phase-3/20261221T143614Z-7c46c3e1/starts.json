@@ -1,0 +1,467 @@
+[
+  {
+    "container_ram": "3.81GiB / 30.16GiB",
+    "device_delta_mib": 12831,
+    "free_after_mib": 16798,
+    "free_before_mib": 29629,
+    "sanity": [
+      {
+        "answer": "blue [abcdefabcdef]",
+        "finish_reason": "stop",
+        "usage": {
+          "completion_tokens": 6,
+          "prompt_tokens": 157,
+          "total_tokens": 163
+        }
+      },
+      {
+        "answer": "\u0e2a\u0e35\u0e1f\u0e49\u0e32 [abcdefabcdef]",
+        "finish_reason": "stop",
+        "usage": {
+          "completion_tokens": 9,
+          "prompt_tokens": 165,
+          "total_tokens": 174
+        }
+      }
+    ],
+    "sequences": 1,
+    "startup_s": 107.43433009996079,
+    "through_warm_s": 140.66174889996182,
+    "version": "0.30.0",
+    "weights_gib_reported": 7.64
+  },
+  {
+    "container_ram": "3.716GiB / 30.16GiB",
+    "device_delta_mib": 12797,
+    "free_after_mib": 16832,
+    "free_before_mib": 29629,
+    "sanity": [
+      {
+        "answer": "blue [abcdefabcdef]",
+        "finish_reason": "stop",
+        "usage": {
+          "completion_tokens": 6,
+          "prompt_tokens": 157,
+          "total_tokens": 163
+        }
+      },
+      {
+        "answer": "\u0e2a\u0e35\u0e1f\u0e49\u0e32 [abcdefabcdef]",
+        "finish_reason": "stop",
+        "usage": {
+          "completion_tokens": 9,
+          "prompt_tokens": 165,
+          "total_tokens": 174
+        }
+      }
+    ],
+    "sequences": 10,
+    "startup_s": 101.11326070001815,
+    "through_warm_s": 134.40485940000508,
+    "version": "0.30.0",
+    "weights_gib_reported": 7.64
+  },
+  {
+    "container_ram": "3.664GiB / 30.16GiB",
+    "device_delta_mib": 12829,
+    "free_after_mib": 16800,
+    "free_before_mib": 29629,
+    "sanity": [
+      {
+        "answer": "blue [abcdefabcdef]",
+        "finish_reason": "stop",
+        "usage": {
+          "completion_tokens": 6,
+          "prompt_tokens": 157,
+          "total_tokens": 163
+        }
+      },
+      {
+        "answer": "\u0e2a\u0e35\u0e1f\u0e49\u0e32 [abcdefabcdef]",
+        "finish_reason": "stop",
+        "usage": {
+          "completion_tokens": 9,
+          "prompt_tokens": 165,
+          "total_tokens": 174
+        }
+      }
+    ],
+    "sequences": 1,
+    "startup_s": 103.46272880001925,
+    "through_warm_s": 136.86738419998437,
+    "version": "0.30.0",
+    "weights_gib_reported": 7.64
+  },
+  {
+    "container_ram": "3.666GiB / 30.16GiB",
+    "device_delta_mib": 12797,
+    "free_after_mib": 16804,
+    "free_before_mib": 29601,
+    "sanity": [
+      {
+        "answer": "blue [abcdefabcdef]",
+        "finish_reason": "stop",
+        "usage": {
+          "completion_tokens": 6,
+          "prompt_tokens": 157,
+          "total_tokens": 163
+        }
+      },
+      {
+        "answer": "\u0e2a\u0e35\u0e1f\u0e49\u0e32 [abcdefabcdef]",
+        "finish_reason": "stop",
+        "usage": {
+          "completion_tokens": 9,
+          "prompt_tokens": 165,
+          "total_tokens": 174
+        }
+      }
+    ],
+    "sequences": 10,
+    "startup_s": 102.56151809997391,
+    "through_warm_s": 135.8281795999501,
+    "version": "0.30.0",
+    "weights_gib_reported": 7.64
+  },
+  {
+    "container_ram": "3.716GiB / 30.16GiB",
+    "device_delta_mib": 12830,
+    "free_after_mib": 16770,
+    "free_before_mib": 29600,
+    "sanity": [
+      {
+        "answer": "blue [abcdefabcdef]",
+        "finish_reason": "stop",
+        "usage": {
+          "completion_tokens": 6,
+          "prompt_tokens": 157,
+          "total_tokens": 163
+        }
+      },
+      {
+        "answer": "\u0e2a\u0e35\u0e1f\u0e49\u0e32 [abcdefabcdef]",
+        "finish_reason": "stop",
+        "usage": {
+          "completion_tokens": 9,
+          "prompt_tokens": 165,
+          "total_tokens": 174
+        }
+      }
+    ],
+    "sequences": 1,
+    "startup_s": 103.15379399992526,
+    "through_warm_s": 137.05406489991583,
+    "version": "0.30.0",
+    "weights_gib_reported": 7.64
+  },
+  {
+    "container_ram": "3.665GiB / 30.16GiB",
+    "device_delta_mib": 12799,
+    "free_after_mib": 16802,
+    "free_before_mib": 29601,
+    "sanity": [
+      {
+        "answer": "blue [abcdefabcdef]",
+        "finish_reason": "stop",
+        "usage": {
+          "completion_tokens": 6,
+          "prompt_tokens": 157,
+          "total_tokens": 163
+        }
+      },
+      {
+        "answer": "\u0e2a\u0e35\u0e1f\u0e49\u0e32 [abcdefabcdef]",
+        "finish_reason": "stop",
+        "usage": {
+          "completion_tokens": 9,
+          "prompt_tokens": 165,
+          "total_tokens": 174
+        }
+      }
+    ],
+    "sequences": 10,
+    "startup_s": 102.20512320008129,
+    "through_warm_s": 136.2027584000025,
+    "version": "0.30.0",
+    "weights_gib_reported": 7.64
+  },
+  {
+    "container_ram": "3.722GiB / 30.16GiB",
+    "device_delta_mib": 12832,
+    "free_after_mib": 16768,
+    "free_before_mib": 29600,
+    "sanity": [
+      {
+        "answer": "blue [abcdefabcdef]",
+        "finish_reason": "stop",
+        "usage": {
+          "completion_tokens": 6,
+          "prompt_tokens": 157,
+          "total_tokens": 163
+        }
+      },
+      {
+        "answer": "\u0e2a\u0e35\u0e1f\u0e49\u0e32 [abcdefabcdef]",
+        "finish_reason": "stop",
+        "usage": {
+          "completion_tokens": 9,
+          "prompt_tokens": 165,
+          "total_tokens": 174
+        }
+      }
+    ],
+    "sequences": 1,
+    "startup_s": 104.33987679996062,
+    "through_warm_s": 137.82038669998292,
+    "version": "0.30.0",
+    "weights_gib_reported": 7.64
+  },
+  {
+    "container_ram": "3.763GiB / 30.16GiB",
+    "device_delta_mib": 12828,
+    "free_after_mib": 16771,
+    "free_before_mib": 29599,
+    "sanity": [
+      {
+        "answer": "blue [abcdefabcdef]",
+        "finish_reason": "stop",
+        "usage": {
+          "completion_tokens": 6,
+          "prompt_tokens": 157,
+          "total_tokens": 163
+        }
+      },
+      {
+        "answer": "\u0e2a\u0e35\u0e1f\u0e49\u0e32 [abcdefabcdef]",
+        "finish_reason": "stop",
+        "usage": {
+          "completion_tokens": 9,
+          "prompt_tokens": 165,
+          "total_tokens": 174
+        }
+      }
+    ],
+    "sequences": 10,
+    "startup_s": 103.00669840001501,
+    "through_warm_s": 136.48807490000036,
+    "version": "0.30.0",
+    "weights_gib_reported": 7.64
+  },
+  {
+    "container_ram": "3.658GiB / 30.16GiB",
+    "device_delta_mib": 12833,
+    "free_after_mib": 16737,
+    "free_before_mib": 29570,
+    "sanity": [
+      {
+        "answer": "blue [abcdefabcdef]",
+        "finish_reason": "stop",
+        "usage": {
+          "completion_tokens": 6,
+          "prompt_tokens": 157,
+          "total_tokens": 163
+        }
+      },
+      {
+        "answer": "\u0e2a\u0e35\u0e1f\u0e49\u0e32 [abcdefabcdef]",
+        "finish_reason": "stop",
+        "usage": {
+          "completion_tokens": 9,
+          "prompt_tokens": 165,
+          "total_tokens": 174
+        }
+      }
+    ],
+    "sequences": 1,
+    "startup_s": 102.13822949992027,
+    "through_warm_s": 135.27335049991962,
+    "version": "0.30.0",
+    "weights_gib_reported": 7.64
+  },
+  {
+    "container_ram": "3.768GiB / 30.16GiB",
+    "device_delta_mib": 12796,
+    "free_after_mib": 16772,
+    "free_before_mib": 29568,
+    "sanity": [
+      {
+        "answer": "blue [abcdefabcdef]",
+        "finish_reason": "stop",
+        "usage": {
+          "completion_tokens": 6,
+          "prompt_tokens": 157,
+          "total_tokens": 163
+        }
+      },
+      {
+        "answer": "\u0e2a\u0e35\u0e1f\u0e49\u0e32 [abcdefabcdef]",
+        "finish_reason": "stop",
+        "usage": {
+          "completion_tokens": 9,
+          "prompt_tokens": 165,
+          "total_tokens": 174
+        }
+      }
+    ],
+    "sequences": 10,
+    "startup_s": 101.52659940009471,
+    "through_warm_s": 135.27763470006175,
+    "version": "0.30.0",
+    "weights_gib_reported": 7.64
+  },
+  {
+    "container_ram": "3.718GiB / 30.16GiB",
+    "device_delta_mib": 12831,
+    "free_after_mib": 16738,
+    "free_before_mib": 29569,
+    "sanity": [
+      {
+        "answer": "blue [abcdefabcdef]",
+        "finish_reason": "stop",
+        "usage": {
+          "completion_tokens": 6,
+          "prompt_tokens": 157,
+          "total_tokens": 163
+        }
+      },
+      {
+        "answer": "\u0e2a\u0e35\u0e1f\u0e49\u0e32 [abcdefabcdef]",
+        "finish_reason": "stop",
+        "usage": {
+          "completion_tokens": 9,
+          "prompt_tokens": 165,
+          "total_tokens": 174
+        }
+      }
+    ],
+    "sequences": 1,
+    "startup_s": 101.81355409999378,
+    "through_warm_s": 135.23567179997917,
+    "version": "0.30.0",
+    "weights_gib_reported": 7.64
+  },
+  {
+    "container_ram": "3.695GiB / 30.16GiB",
+    "device_delta_mib": 12797,
+    "free_after_mib": 16770,
+    "free_before_mib": 29567,
+    "sanity": [
+      {
+        "answer": "blue [abcdefabcdef]",
+        "finish_reason": "stop",
+        "usage": {
+          "completion_tokens": 6,
+          "prompt_tokens": 157,
+          "total_tokens": 163
+        }
+      },
+      {
+        "answer": "\u0e2a\u0e35\u0e1f\u0e49\u0e32 [abcdefabcdef]",
+        "finish_reason": "stop",
+        "usage": {
+          "completion_tokens": 9,
+          "prompt_tokens": 165,
+          "total_tokens": 174
+        }
+      }
+    ],
+    "sequences": 10,
+    "startup_s": 101.37954529991839,
+    "through_warm_s": 134.83772079995833,
+    "version": "0.30.0",
+    "weights_gib_reported": 7.64
+  },
+  {
+    "container_ram": "3.666GiB / 30.16GiB",
+    "device_delta_mib": 12831,
+    "free_after_mib": 16706,
+    "free_before_mib": 29537,
+    "sanity": [
+      {
+        "answer": "blue [abcdefabcdef]",
+        "finish_reason": "stop",
+        "usage": {
+          "completion_tokens": 6,
+          "prompt_tokens": 157,
+          "total_tokens": 163
+        }
+      },
+      {
+        "answer": "\u0e2a\u0e35\u0e1f\u0e49\u0e32 [abcdefabcdef]",
+        "finish_reason": "stop",
+        "usage": {
+          "completion_tokens": 9,
+          "prompt_tokens": 165,
+          "total_tokens": 174
+        }
+      }
+    ],
+    "sequences": 1,
+    "startup_s": 102.1445429000305,
+    "through_warm_s": 135.77690459997393,
+    "version": "0.30.0",
+    "weights_gib_reported": 7.64
+  },
+  {
+    "container_ram": "3.734GiB / 30.16GiB",
+    "device_delta_mib": 12800,
+    "free_after_mib": 16738,
+    "free_before_mib": 29538,
+    "sanity": [
+      {
+        "answer": "blue [abcdefabcdef]",
+        "finish_reason": "stop",
+        "usage": {
+          "completion_tokens": 6,
+          "prompt_tokens": 157,
+          "total_tokens": 163
+        }
+      },
+      {
+        "answer": "\u0e2a\u0e35\u0e1f\u0e49\u0e32 [abcdefabcdef]",
+        "finish_reason": "stop",
+        "usage": {
+          "completion_tokens": 9,
+          "prompt_tokens": 165,
+          "total_tokens": 174
+        }
+      }
+    ],
+    "sequences": 10,
+    "startup_s": 101.83780410001054,
+    "through_warm_s": 135.2791071999818,
+    "version": "0.30.0",
+    "weights_gib_reported": 7.64
+  },
+  {
+    "container_ram": "3.764GiB / 30.16GiB",
+    "device_delta_mib": 12797,
+    "free_after_mib": 15527,
+    "free_before_mib": 28324,
+    "sanity": [
+      {
+        "answer": "blue [abcdefabcdef]",
+        "finish_reason": "stop",
+        "usage": {
+          "completion_tokens": 6,
+          "prompt_tokens": 157,
+          "total_tokens": 163
+        }
+      },
+      {
+        "answer": "\u0e2a\u0e35\u0e1f\u0e49\u0e32 [abcdefabcdef]",
+        "finish_reason": "stop",
+        "usage": {
+          "completion_tokens": 9,
+          "prompt_tokens": 165,
+          "total_tokens": 174
+        }
+      }
+    ],
+    "sequences": 10,
+    "startup_s": 103.54811500001233,
+    "through_warm_s": 137.75993499998003,
+    "version": "0.30.0",
+    "weights_gib_reported": 7.64
+  }
+]

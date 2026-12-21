@@ -1,0 +1,10 @@
+{
+  "free_mib": {
+    "R0": 28353,
+    "R1": 27262,
+    "idle": 29460
+  },
+  "phase1": "9336a46ebf836180033cbc3c7d378bfc07624462a1bcb6456d4ef8acfaffae1a",
+  "phase2": "999df78eb90eafdf0b37d2cd28cac1c03d296e50c955eedf8cb77e6ab4f3129d",
+  "released_mib": 29464
+}

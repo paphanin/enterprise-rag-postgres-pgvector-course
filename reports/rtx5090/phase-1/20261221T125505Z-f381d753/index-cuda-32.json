@@ -1,0 +1,21 @@
+{
+  "batch": 32,
+  "board_peak_mib_including_load": 4889.0,
+  "chunks": 1024,
+  "chunks_s": 2214.7562060106143,
+  "counts": {
+    "32": 32
+  },
+  "device": "cuda",
+  "embedding_s": 0.4623533719968691,
+  "index_s": 1.1268555709975772,
+  "load_s": 3.991271463000885,
+  "peak_allocated": 1469129728,
+  "peak_reserved": 1730150400,
+  "peak_rss_kib": 1985732,
+  "snapshot": "555cc7fbcaef6c92491edd66729b1c089c6bcfb9e9ab0f6b03176e9574daaf30",
+  "tokens": 68129,
+  "tokens_s": 147352.66167900112,
+  "truncations": 10,
+  "write_s": 0.664273869999306
+}

@@ -1,0 +1,120 @@
+{
+  "recipe": {
+    "compose": "71ec1cd4b1f1468d9674bc6155f81d1c9af40e6e46547c0ff04521e9306d35f1",
+    "prompts": "8b9a5d6c3993e8da8bcc72d1a3b71e0b5a76ba8ceeda9a3415a70aab5135fc27",
+    "rules": {
+      "context_tokens": 2048,
+      "delivery": "Matched C5 comparison. Deltas provisional, final validation mandatory.",
+      "engine": "Higher C5 median validated throughput, tie by lower terminal p95",
+      "kv_bytes": 4294967296,
+      "labels": "e6f034b70da92c4d1978b27b7087840da213aff0e646323f31c38c80cc3435e9",
+      "license": "Apache-2.0",
+      "limits": [
+        1,
+        10
+      ],
+      "max_batched_tokens": 2048,
+      "model": "Qwen/Qwen3-4B-Instruct-2507",
+      "output_tokens": 64,
+      "path": "No drop in either accuracy. If tied prefer faster. Require p95 ratio <=1.25 for gains.",
+      "precision": "bf16",
+      "prefix_cache": false,
+      "reliability": "No tenant leaks, accepted invalid IDs, fallback or transport failures at C5",
+      "revision": "cdbee75f17c01a7cc42f958dc650907174af0554",
+      "seed": 5090,
+      "temperature": 0
+    }
+  },
+  "schedule": [
+    [
+      "S1",
+      5,
+      1
+    ],
+    [
+      "S10",
+      5,
+      1
+    ],
+    [
+      "S10",
+      5,
+      2
+    ],
+    [
+      "S1",
+      5,
+      2
+    ],
+    [
+      "S1",
+      5,
+      3
+    ],
+    [
+      "S10",
+      5,
+      3
+    ],
+    [
+      "S1",
+      1,
+      1
+    ],
+    [
+      "S10",
+      1,
+      1
+    ],
+    [
+      "S10",
+      1,
+      2
+    ],
+    [
+      "S1",
+      1,
+      2
+    ],
+    [
+      "S1",
+      1,
+      3
+    ],
+    [
+      "S10",
+      1,
+      3
+    ],
+    [
+      "S1",
+      10,
+      1
+    ],
+    [
+      "S10",
+      10,
+      1
+    ],
+    [
+      "S10",
+      10,
+      2
+    ],
+    [
+      "S1",
+      10,
+      2
+    ],
+    [
+      "S1",
+      10,
+      3
+    ],
+    [
+      "S10",
+      10,
+      3
+    ]
+  ]
+}

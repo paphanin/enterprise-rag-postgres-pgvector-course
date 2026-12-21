@@ -1,0 +1,10 @@
+{
+  "C5": true,
+  "fixed_snapshot": true,
+  "index": true,
+  "integration": true,
+  "real_preflight": true,
+  "restart": true,
+  "source": true,
+  "unit": true
+}

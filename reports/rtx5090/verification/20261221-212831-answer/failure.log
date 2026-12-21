@@ -1,0 +1,1 @@
+Deployment refused inherited ingestion URL after Compose multi-overlay merge. Explicitly clear the variable and rerun isolated smoke.

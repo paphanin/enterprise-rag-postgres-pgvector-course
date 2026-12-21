@@ -1,0 +1,19 @@
+{
+  "batch": 1,
+  "board_peak_mib_including_load": 2621.0,
+  "chunks": 1024,
+  "chunks_s": 67.27694720777595,
+  "counts": {
+    "1": 1024
+  },
+  "device": "cpu",
+  "embedding_s": 15.220666847999382,
+  "index_s": 15.919683379001071,
+  "load_s": 2.130727122003009,
+  "peak_rss_kib": 1292456,
+  "snapshot": "b210bfad8c840b7d5fa41f4b7213d94b306fcdf34b15771b44be5a66e4736903",
+  "tokens": 68129,
+  "tokens_s": 4476.085094061101,
+  "truncations": 10,
+  "write_s": 0.6990079780007363
+}

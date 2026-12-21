@@ -1,0 +1,69 @@
+{
+  "runs": [
+    {
+      "attempted": 180202,
+      "failures": 0,
+      "phase": 1,
+      "repetitions": 21,
+      "table": "timings",
+      "timed_out": 0,
+      "validated": 180202
+    },
+    {
+      "attempted": 113944,
+      "failures": 0,
+      "phase": 2,
+      "repetitions": 18,
+      "table": "timings",
+      "timed_out": 0,
+      "validated": 113944
+    },
+    {
+      "attempted": 12324,
+      "failures": 0,
+      "phase": 3,
+      "repetitions": 18,
+      "table": "3a",
+      "timed_out": 0,
+      "validated": 12324
+    },
+    {
+      "attempted": 13164,
+      "failures": 719,
+      "phase": 3,
+      "repetitions": 18,
+      "table": "3b",
+      "timed_out": 0,
+      "validated": 12445
+    },
+    {
+      "attempted": 5833,
+      "failures": 181,
+      "phase": 3,
+      "repetitions": 6,
+      "table": "delivery",
+      "timed_out": 0,
+      "validated": 5652
+    }
+  ],
+  "selections": [
+    {
+      "files": 110,
+      "phase": 1,
+      "run": "20261221T125505Z-f381d753",
+      "sha256": "9c7171f0abf3de06a849890104100c936b486b73a2e4c26002456c8f48e021c1"
+    },
+    {
+      "files": 80,
+      "phase": 2,
+      "run": "20261221T134420Z-20e3a9fd",
+      "sha256": "94dc7f13d6b286888634d10161d15993e73d74c4e6825b5afcfb0a8b8beec86b"
+    },
+    {
+      "files": 138,
+      "phase": 3,
+      "run": "20261221T143614Z-7c46c3e1",
+      "sha256": "c97bdae18c4aeccbe029701fb5f266db655372b452d83c016f8ade6abddb8b9d"
+    }
+  ]
+}

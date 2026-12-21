@@ -1,0 +1,17 @@
+# Reuse prebuilt CUDA + Python wheels. Separate immutable container and venv,
+# no server entry point, model files, or generation process.
+FROM vllm/vllm-openai:v0.30.0@sha256:8a69ffad015f138d7170c4ddc429e230a3bc1c1719f67e14324749df200a4b90
+ENTRYPOINT []
+WORKDIR /course
+ENV PYTHONDONTWRITEBYTECODE=1 PYTHONUNBUFFERED=1 HOME=/tmp HF_HUB_OFFLINE=1 TOKENIZERS_PARALLELISM=false
+COPY requirements*.txt ./
+RUN python3 -m venv --system-site-packages /opt/encoder && \
+    /opt/encoder/bin/pip install --no-cache-dir --ignore-installed --no-deps -r requirements.txt
+ENV PATH=/opt/encoder/bin:$PATH
+RUN python -c "import importlib.metadata as m,pathlib; assert all(m.version(k)==v for k,v in (s.split('==') for s in pathlib.Path('requirements-encoder.txt').read_text().splitlines() if '==' in s))"
+COPY app ./app
+COPY tests ./tests
+COPY bench ./bench
+COPY scripts ./scripts
+USER 10001:10001
+CMD ["uvicorn","app.main:app","--host","0.0.0.0","--port","8000","--no-access-log","--no-server-header"]

@@ -1,0 +1,4 @@
+# Keep benchmark inputs consistent across Windows and Linux checkouts.
+* text=auto eol=lf
+# Sealed artifacts include CRLF logs, raw binary data and LF JSON.
+reports/rtx5090/** -text

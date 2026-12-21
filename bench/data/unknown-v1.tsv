@@ -1,0 +1,19 @@
+split	tenant	slug	lang	query	rationale
+dev	1	glider	en	What is the glider club joining fee?	No glider club is listed.
+dev	2	prism	en	Where does the prism polishing lesson take place?	None of the classes covers polishing prisms.
+dev	1	raft	th	ให้เช่าแพไม้ไผ่วันละเท่าไร	The corpus contains no bamboo raft rentals.
+dev	2	mask	th	ยืมหน้ากากโขนได้นานกี่วัน	No dance masks are available for loan.
+heldout	1	lamp	en	How many solar lamps come in the astronomy kit?	Observatory access and queues do not document a lamp kit.
+heldout	2	mosaic	en	How much does it cost to mail a finished mosaic?	No shipment tariff for mosaics exists.
+heldout	1	loom-pass	en	What is the yearly fee for a floor loom membership?	The weekly time limit gives no annual fee.
+heldout	2	celery	en	Can I hire a celery juicer for a weekend?	The cider press notices cover only cider equipment.
+heldout	1	dye-time	en	How long is the indigo workshop?	The class lists materials without specifying a duration.
+heldout	2	guide	en	Which languages does the trout hatchery guide speak?	The tours specify seasonal starting places, with no language list.
+heldout	1	refund	en	How many days do I have to return an unused street festival ticket?	No ticket refund window is stated.
+heldout	2	map-price	en	What is the price per tracing of an old hiking map?	The archive states the turnaround time only.
+heldout	1	improv	en	Where is the comedy improvisation contest held?	There is no improvisation contest.
+heldout	2	opera	en	What time is the opera costume fitting?	The late seating rule gives no fitting appointments.
+heldout	1	rice-time	th	เรียนทำข้าวเหนียวมะม่วงนานกี่ชั่วโมง	The cooking notice gives no class duration.
+heldout	2	ferry-price	th	ค่าเรือข้ามฟากไปเกาะสนราคาเท่าไร	The ferry timetable does not include fares.
+heldout	1	orchid-price	th	รถรับส่งจากสวนกล้วยไม้คิดค่าโดยสารเท่าไร	Shuttle frequency does not imply a fare.
+heldout	2	umbrella-price	th	ค่าเช่าแผงในตลาดร่มกระดาษกี่บาท	The weekly closure does not determine rent.

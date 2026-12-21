@@ -1,0 +1,106 @@
+{
+  "arm": "S10",
+  "c5": {
+    "S1": {
+      "output_tokens_s": 79.49904008939984,
+      "p95_ms": 1282.264,
+      "peak_board_mib": 15419.0,
+      "ttft_ms": 1118.7624,
+      "valid_p95_ms": 1282.264,
+      "validated_s": 5.560984178438979,
+      "wh_per_1000": 18.418951750992065
+    },
+    "S10": {
+      "output_tokens_s": 260.213831805272,
+      "p95_ms": 521.1556,
+      "peak_board_mib": 15396.0,
+      "ttft_ms": 99.6779,
+      "valid_p95_ms": 521.1556,
+      "validated_s": 18.261681313553307,
+      "wh_per_1000": 6.781534959230999
+    }
+  },
+  "median_p95_delta_ms": -761.1083999999998,
+  "median_p95_ratio": 0.40643393248192267,
+  "median_validated_delta_s": 12.690918478897267,
+  "pairs": [
+    {
+      "concurrency": 5,
+      "output_delta_s": 179.7699692944335,
+      "p95_delta_ms": -749.3739,
+      "p95_ratio": 0.40987522450367825,
+      "rep": 1,
+      "validated_delta_s": 12.62029170145031
+    },
+    {
+      "concurrency": 5,
+      "output_delta_s": 180.9376854597691,
+      "p95_delta_ms": -761.1083999999998,
+      "p95_ratio": 0.40643393248192267,
+      "rep": 2,
+      "validated_delta_s": 12.743730909328377
+    },
+    {
+      "concurrency": 5,
+      "output_delta_s": 180.71479171587214,
+      "p95_delta_ms": -813.5838,
+      "p95_ratio": 0.4041799192770748,
+      "rep": 3,
+      "validated_delta_s": 12.690918478897267
+    },
+    {
+      "concurrency": 1,
+      "output_delta_s": 0.22619860731109043,
+      "p95_delta_ms": -37.73000000000002,
+      "p95_ratio": 0.905556567936192,
+      "rep": 1,
+      "validated_delta_s": 0.03281716192726769
+    },
+    {
+      "concurrency": 1,
+      "output_delta_s": -4.335979104921719,
+      "p95_delta_ms": 129.23289999999997,
+      "p95_ratio": 1.4199523416943882,
+      "rep": 2,
+      "validated_delta_s": -0.3158892184714128
+    },
+    {
+      "concurrency": 1,
+      "output_delta_s": -4.681175031808451,
+      "p95_delta_ms": 39.256200000000035,
+      "p95_ratio": 1.1145545988960726,
+      "rep": 3,
+      "validated_delta_s": -0.3127966401871367
+    },
+    {
+      "concurrency": 10,
+      "output_delta_s": 307.8584994061062,
+      "p95_delta_ms": -1480.2813,
+      "p95_ratio": 0.3164261143946695,
+      "rep": 1,
+      "validated_delta_s": 21.69923460163906
+    },
+    {
+      "concurrency": 10,
+      "output_delta_s": 304.82398165820786,
+      "p95_delta_ms": -1697.6118000000001,
+      "p95_ratio": 0.2956415092468607,
+      "rep": 2,
+      "validated_delta_s": 21.465571167560576
+    },
+    {
+      "concurrency": 10,
+      "output_delta_s": 306.85392093236715,
+      "p95_delta_ms": -1674.734,
+      "p95_ratio": 0.2975437010847606,
+      "rep": 3,
+      "validated_delta_s": 21.571359902671063
+    }
+  ],
+  "reason": "S10 delivered higher median validated throughput at five clients.",
+  "reliable": {
+    "S1": true,
+    "S10": true
+  },
+  "sequences": 10
+}

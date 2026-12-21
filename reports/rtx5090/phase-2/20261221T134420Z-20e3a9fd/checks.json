@@ -1,0 +1,14 @@
+{
+  "C5": true,
+  "compatibility": true,
+  "course_unit_replay": true,
+  "dev_control": true,
+  "fault": true,
+  "heldout_control": true,
+  "integration": true,
+  "replay": true,
+  "restored": true,
+  "source": true,
+  "unit": true,
+  "unloaded": true
+}

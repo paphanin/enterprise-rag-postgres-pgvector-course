@@ -3,23 +3,56 @@ name: CI
 on:
   push:
   pull_request:
+  workflow_call:
 
 permissions:
   contents: read
 
 jobs:
   test:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    env:
+      IMAGE: rag-ci:${{ github.sha }}
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      - uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd # v6.0.2
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@a309ff8b426b58ec0e2a45f0f869d46889d02405 # v6.2.0
         with:
           python-version: "3.12"
-      - name: Unit tests
-        run: python -m unittest discover -s tests -v
-      - name: Syntax check
-        run: python -m compileall app tests
-      - name: Validate Compose
-        run: docker compose config --quiet
-      - name: Build API image
-        run: docker compose build api
+      - name: Offline tests and syntax
+        run: |
+          python -m pip install --no-deps -r requirements.txt
+          python -m pip check
+          python -m unittest discover -s tests -v
+          python -m compileall -q app bench tests scripts
+      - name: Validate Compose and build the exact image under test
+        run: |
+          docker compose config --quiet
+          docker compose -p rag-ci -f compose.yaml -f compose.test.yaml config --quiet
+          docker build -t "$IMAGE" .
+      - name: Fresh and upgraded pgvector, HTTP, C=5, faults and rollback
+        run: python tests/integration/stack.py --suite all --image "$IMAGE" --output integration.json
+      - name: Sanitized diagnostics
+        if: failure()
+        run: |
+          docker compose version
+          if test -f integration.json; then cat integration.json; fi
+      - uses: actions/upload-artifact@bbbca2ddaa5d8feaa63e36b76fdaad77386f024f # v7.0.0
+        if: always()
+        with:
+          name: integration-${{ github.run_id }}-${{ github.run_attempt }}
+          path: integration.json
+          if-no-files-found: warn
+          retention-days: 7
+      - name: Preserve tested image for a trusted manual release
+        if: github.event_name == 'workflow_dispatch' && github.ref == 'refs/heads/main' && github.ref_protected
+        run: docker save "$IMAGE" -o tested.tar
+      - uses: actions/upload-artifact@bbbca2ddaa5d8feaa63e36b76fdaad77386f024f # v7.0.0
+        if: github.event_name == 'workflow_dispatch' && github.ref == 'refs/heads/main' && github.ref_protected
+        with:
+          name: tested-${{ github.sha }}-${{ github.run_attempt }}
+          path: tested.tar
+          if-no-files-found: error
+          retention-days: 1

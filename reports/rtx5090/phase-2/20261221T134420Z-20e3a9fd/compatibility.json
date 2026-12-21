@@ -1,0 +1,74 @@
+{
+  "changes": [],
+  "deltas": {
+    "hybrid": {
+      "en-en": {
+        "mrr_at_5": 0.0,
+        "recall_at_5": 0.0
+      },
+      "en-th": {
+        "mrr_at_5": 0.0,
+        "recall_at_5": 0.0
+      },
+      "overall": {
+        "mrr_at_5": 0.0,
+        "recall_at_5": 0.0
+      },
+      "th-en": {
+        "mrr_at_5": 0.0,
+        "recall_at_5": 0.0
+      },
+      "th-th": {
+        "mrr_at_5": 0.0,
+        "recall_at_5": 0.0
+      }
+    },
+    "keyword": {
+      "en-en": {
+        "mrr_at_5": 0.0,
+        "recall_at_5": 0.0
+      },
+      "en-th": {
+        "mrr_at_5": 0.0,
+        "recall_at_5": 0.0
+      },
+      "overall": {
+        "mrr_at_5": 0.0,
+        "recall_at_5": 0.0
+      },
+      "th-en": {
+        "mrr_at_5": 0.0,
+        "recall_at_5": 0.0
+      },
+      "th-th": {
+        "mrr_at_5": 0.0,
+        "recall_at_5": 0.0
+      }
+    },
+    "vector": {
+      "en-en": {
+        "mrr_at_5": 0.0,
+        "recall_at_5": 0.0
+      },
+      "en-th": {
+        "mrr_at_5": 0.0,
+        "recall_at_5": 0.0
+      },
+      "overall": {
+        "mrr_at_5": 0.0,
+        "recall_at_5": 0.0
+      },
+      "th-en": {
+        "mrr_at_5": 0.0,
+        "recall_at_5": 0.0
+      },
+      "th-th": {
+        "mrr_at_5": 0.0,
+        "recall_at_5": 0.0
+      }
+    }
+  },
+  "passed": true,
+  "regressions": [],
+  "top1_changes": []
+}

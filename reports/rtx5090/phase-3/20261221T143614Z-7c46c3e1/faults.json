@@ -1,0 +1,15 @@
+{
+  "anonymous": 401,
+  "generator_recovery_s": 148.86427310004365,
+  "observed_cancellations": 1,
+  "outage_response_s": 2.874769499991089,
+  "outage_status": 504,
+  "overload_s": 0.7118121999083087,
+  "overload_status": {
+    "200": 16,
+    "503": 24
+  },
+  "post_recovery": true,
+  "search_during_outage": 200,
+  "wrong_tenant": 403
+}
