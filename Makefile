@@ -1,5 +1,5 @@
 PYTHON ?= python3
-.PHONY: test check up seed search down clean integration recovery smoke smoke-phase1 eval-fixture eval-real load preflight bench-phase1 demo-up demo-down
+.PHONY: test check up seed search down clean integration recovery smoke smoke-phase1 eval-fixture eval-real load preflight bench-phase1 bench-phase2 smoke-phase2 demo-up demo-down
 
 test:
 	$(PYTHON) -m unittest discover -s tests -v
@@ -37,6 +37,11 @@ eval-fixture:
 
 bench-phase1 eval-real load:
 	$(PYTHON) -m bench.phase1
+
+bench-phase2:
+	$(PYTHON) -m bench.phase2 --phase1 "$(P1_RUN)"
+
+smoke-phase2: test smoke-phase1
 
 demo-up:
 	$(PYTHON) scripts/demo.py up

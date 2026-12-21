@@ -1,0 +1,8 @@
+services:
+  api:
+    environment:
+      RERANKER: ${RERANKER:-off}
+      CANDIDATE_DEPTH: ${CANDIDATE_DEPTH:-10}
+      RERANK_BATCH: ${RERANK_BATCH:-8}
+      RERANK_FALLBACK: ${RERANK_FALLBACK:-0}
+      TEST_RERANK_FAILURE: ${TEST_RERANK_FAILURE:-0}

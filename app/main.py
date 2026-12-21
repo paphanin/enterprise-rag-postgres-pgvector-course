@@ -20,6 +20,24 @@ from app.db import pool, ready
 from app.dispatch import Busy, EncoderQueue
 from app.embeddings import create_provider
 from app.retrieval import retrieve
+from app.rerank import QueryTooLong, Reranker, TransientError
+
+
+def build_ranker():
+    if settings.reranker == "off":
+        return None
+    from app.rerank import BGE
+    scorer = BGE()
+    if settings.test_rank_failure:
+        original = scorer.score
+
+        def fail_once(query, pairs):
+            scorer.score = original
+            raise TransientError()
+
+        scorer.score = fail_once
+    return Reranker(scorer, batch_size=settings.pair_batch, allow_fallback=settings.fallback,
+                    wait_ms=750, timeout_ms=2100)
 
 
 @asynccontextmanager
@@ -27,10 +45,13 @@ async def lifespan(app: FastAPI):
     provider = create_provider()
     queue = EncoderQueue(provider, settings.capacity, settings.batch, settings.test_delay)
     app.state.encoder = queue
+    app.state.ranker = build_ranker()
     pool.open(wait=False)
     try:
         yield
     finally:
+        if app.state.ranker:
+            app.state.ranker.close()
         queue.close()
         pool.close()
 
@@ -81,7 +102,9 @@ def health(request: Request):
     try:
         encoder = request.app.state.encoder
         with pool.connection(timeout=.25) as connection:
-            if encoder.worker.is_alive() and ready(connection, encoder.provider.name):
+            if (encoder.worker.is_alive() and
+                    (not request.app.state.ranker or request.app.state.ranker.worker.is_alive())
+                    and ready(connection, encoder.provider.name)):
                 return {"status": "ok"}
     except Exception:
         pass
@@ -151,9 +174,24 @@ def search_rows(request, body, tenant_id, deadline):
             raise
         monitor.truncated.inc(timings["truncations"] / timings["batch"])
         stage = "sql"
-        rows = read(tenant_id, body.query, body.limit, vector, encoder.provider.name, deadline, timings)
+        depth = max(settings.candidate_depth, body.limit)
+        rows = read(tenant_id, body.query, depth, vector, encoder.provider.name, deadline, timings)
+        # read() returns after both the transaction and pool lease have ended.
+        ranker = request.app.state.ranker
+        if ranker:
+            stage = "reranking"
+            rows, stats = ranker.rank(body.query, rows, body.limit, deadline)
+            timings.update(stats)
+            for key in ("rerank_queue", "rerank_compute"):
+                monitor.stages.labels(key).observe(stats[key] / 1000)
+            if stats["fallback"]:
+                monitor.errors.labels(stage, "fallback").inc()
+        else:
+            rows = rows[:body.limit]
         remaining(deadline, 1000)
         return rows, timings
+    except QueryTooLong:
+        raise HTTPException(422, "query exceeds pair budget") from None
     except (PoolTimeout, TooManyRequests):
         raise failure("pool", 503) from None
     except (TimeoutError, psycopg.errors.QueryCanceled):
@@ -179,6 +217,8 @@ def search(request: Request, body: SearchRequest):
             monitor.stages.labels(name).observe(timings[name] / 1000)
         if monotonic() >= deadline:
             raise failure("serialization", 504)
+        if timings.get("fallback"):
+            response.headers["X-Rerank-Fallback"] = "1"
         if settings.diagnostics:
             response.headers["X-Stage-Ms"] = json.dumps(
                 {k: round(v, 4) for k, v in timings.items()}, separators=(",", ":"))

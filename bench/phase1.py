@@ -49,7 +49,7 @@ def measure(lab, arm, c, rep, profile, pilot=False):
         lab.start()
         lab.profile = arm
     with Board() as board:
-        result = exercise(lab.url, Search(), c, 5 if pilot else 15, 10 if pilot else 60,
+        result = exercise(lab.url, Search(reranked=arm == "R1"), c, 5 if pilot else 15, 10 if pilot else 60,
                           run.path / (tag + ".jsonl.gz"), seed=5090 + rep, observer=board.observe)
     status, metrics = request(lab.port, "/metrics", token=lab.env["METRICS_TOKEN"])
     check(status == 200, "scrape failed")

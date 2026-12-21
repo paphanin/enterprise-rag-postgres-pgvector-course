@@ -30,7 +30,8 @@ def connect(url, timeout=6):
 
 
 class Search:
-    def __init__(self):
+    def __init__(self, reranked=False):
+        self.reranked = reranked
         self.queries = cases("dev")
         self.docs = {str(d.document_id): d for d in documents()}
 
@@ -52,7 +53,17 @@ class Search:
                 return {"error": "isolation"}
             if not math.isfinite(row["score"]) or not row["chunk_id"]:
                 return {"error": "shape"}
-        return {"ms": json.loads(response.getheader("X-Stage-Ms"))}
+        stats = json.loads(response.getheader("X-Stage-Ms"))
+        if stats.get("fallback") or response.getheader("X-Rerank-Fallback"):
+            return {"error": "fallback", "ms": stats}
+        if self.reranked:
+            scores = [r.get("reranker_score") for r in rows]
+            if (not all(isinstance(v, (int, float)) and math.isfinite(v) for v in scores)
+                    or scores != sorted(scores, reverse=True) or "rerank_compute" not in stats):
+                return {"error": "invalid_reranking"}
+        elif any("reranker_score" in row for row in rows):
+            return {"error": "unexpected_reranking"}
+        return {"ms": stats}
 
 
 def exercise(url, request, concurrency, warmup, seconds, trace, seed=5090, timeout=6, observer=None):
@@ -120,6 +131,8 @@ def exercise(url, request, concurrency, warmup, seconds, trace, seed=5090, timeo
                           for k in sorted({k for r in valid for k in r.get("ms", {})})},
                   batches=Counter(r["ms"]["batch"] for r in valid if "batch" in r.get("ms", {})),
                   trace=trace.name)
+    result.update(fallbacks=errors["fallback"], rerank_truncations=sum(
+        r.get("ms", {}).get("rerank_truncations", 0) for r in measured))
     if observer:
         observer(result, measured, epochs[-1], elapsed)
     return result

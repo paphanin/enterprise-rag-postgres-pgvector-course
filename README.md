@@ -166,6 +166,8 @@ The default course and CI stay offline with respect to model downloads.
 | `make recovery` | Also exercise outages, saturation, rollback and a fresh restore |
 | `make preflight` | Host inventory |
 | `make bench-phase1` | Full real CPU/GPU indexing, retrieval quality and paired HTTP runs. `make load` and `make eval-real` run this same complete experiment |
+| `make smoke-phase2` | Test reranker ordering, deadlines, fallback, metrics and the course API without weights |
+| `make bench-phase2 P1_RUN=<id>` | Verify and restore a sealed Phase 1 index. Run fixed-candidate and HTTP reranking comparisons |
 | `make demo-up` and `make demo-down` | Start or stop the private CPU teaching demo |
 
 A benchmark requires a clean local commit. Its unique directory under

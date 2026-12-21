@@ -104,3 +104,36 @@ For saturation, graph rag_pool_used and rag_inflight together and break down
 rag_stage_duration_seconds_bucket by stage. Telemetry excludes identities,
 queries, raw errors and credentials. Request IDs exist only in structured logs.
 See [storage](storage.md), [deployment](operations.md) and [costs](costs.md).
+
+## Phase 2 reproduction
+
+Use the sealed Phase 1 directory name, including its timestamp and random suffix.
+The entry point verifies the selection and every underlying file, restores the
+dump into a new local project, replays the selected E5 profile and fails on
+ranking drift. The first-stage weights, index and filters remain unchanged.
+
+```bash
+make smoke-phase2
+make bench-phase2 P1_RUN=20261221T125505Z-f381d753
+# Equivalent on Windows
+python.exe -m bench.phase2 --phase1 20261221T125505Z-f381d753
+```
+
+The full run obtains the [Apache-2.0 BGE cross-encoder](https://huggingface.co/BAAI/bge-reranker-v2-m3)
+and fast tokenizer at revision 953dc6f6f85a1b2dbfca4c34a2796e7dde08d41e.
+The one warmed BF16 instance uses SDPA and a maximum of 512 tokens per pair.
+Queries must fit intact. Any truncation affects the passage tail. A pool of
+up to 20 authorized documents is frozen before rescoring. The service waits
+at most 750 ms for the ranker and 2100 ms overall for that stage, bounded by
+the remaining request deadline. At most 16 requests can occupy this queue
+including the running request. The ranker never owns a DB connection.
+Production-style failure handling is opt-in via RERANK_FALLBACK=1. Only a
+transient scoring error may return the authorized order and the response sets
+X-Rerank-Fallback. A fault injection in a disposable stack verifies this
+once before the normal runs, which disable fallback. No fake failure endpoint
+is exposed.
+
+Use the optional compose.rerank.yaml with the two encoder overlays to set
+RERANKER=bge, CANDIDATE_DEPTH=10 or 20, and RERANK_BATCH=1 or 8. The default
+is off. The original score remains the reciprocal-rank fusion score. Enabled
+responses add reranker_score. No generation component is required.
