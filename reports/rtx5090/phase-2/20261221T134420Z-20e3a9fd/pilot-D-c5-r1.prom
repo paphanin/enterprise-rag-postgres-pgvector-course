@@ -1,0 +1,194 @@
+# HELP python_gc_objects_collected_total Objects collected during gc
+# TYPE python_gc_objects_collected_total counter
+python_gc_objects_collected_total{generation="0"} 8281.0
+python_gc_objects_collected_total{generation="1"} 1159.0
+python_gc_objects_collected_total{generation="2"} 396.0
+# HELP python_gc_objects_uncollectable_total Uncollectable objects found during GC
+# TYPE python_gc_objects_uncollectable_total counter
+python_gc_objects_uncollectable_total{generation="0"} 0.0
+python_gc_objects_uncollectable_total{generation="1"} 0.0
+python_gc_objects_uncollectable_total{generation="2"} 0.0
+# HELP python_gc_collections_total Number of times this generation was collected
+# TYPE python_gc_collections_total counter
+python_gc_collections_total{generation="0"} 1322.0
+python_gc_collections_total{generation="1"} 120.0
+python_gc_collections_total{generation="2"} 7.0
+# HELP python_info Python platform information
+# TYPE python_info gauge
+python_info{implementation="CPython",major="3",minor="12",patchlevel="3",version="3.12.3"} 1.0
+# HELP process_virtual_memory_bytes Virtual memory size in bytes.
+# TYPE process_virtual_memory_bytes gauge
+process_virtual_memory_bytes 9.2146774016e+010
+# HELP process_resident_memory_bytes Resident memory size in bytes.
+# TYPE process_resident_memory_bytes gauge
+process_resident_memory_bytes 2.04419072e+09
+# HELP process_start_time_seconds Start time of the process since unix epoch in seconds.
+# TYPE process_start_time_seconds gauge
+process_start_time_seconds 1.79786092091e+09
+# HELP process_cpu_seconds_total Total user and system CPU time spent in seconds.
+# TYPE process_cpu_seconds_total counter
+process_cpu_seconds_total 26.91
+# HELP process_open_fds Number of open file descriptors.
+# TYPE process_open_fds gauge
+process_open_fds 37.0
+# HELP process_max_fds Maximum number of open file descriptors.
+# TYPE process_max_fds gauge
+process_max_fds 1.048576e+06
+# HELP rag_requests_total Completed HTTP responses
+# TYPE rag_requests_total counter
+rag_requests_total{status="2xx"} 3400.0
+# HELP rag_requests_created Completed HTTP responses
+# TYPE rag_requests_created gauge
+rag_requests_created{status="2xx"} 1.7978609322335837e+09
+# HELP rag_request_duration_seconds HTTP completion
+# TYPE rag_request_duration_seconds histogram
+rag_request_duration_seconds_bucket{le="0.005"} 0.0
+rag_request_duration_seconds_bucket{le="0.01"} 1.0
+rag_request_duration_seconds_bucket{le="0.025"} 3105.0
+rag_request_duration_seconds_bucket{le="0.05"} 3392.0
+rag_request_duration_seconds_bucket{le="0.075"} 3395.0
+rag_request_duration_seconds_bucket{le="0.1"} 3395.0
+rag_request_duration_seconds_bucket{le="0.25"} 3395.0
+rag_request_duration_seconds_bucket{le="0.5"} 3400.0
+rag_request_duration_seconds_bucket{le="0.75"} 3400.0
+rag_request_duration_seconds_bucket{le="1.0"} 3400.0
+rag_request_duration_seconds_bucket{le="2.5"} 3400.0
+rag_request_duration_seconds_bucket{le="5.0"} 3400.0
+rag_request_duration_seconds_bucket{le="7.5"} 3400.0
+rag_request_duration_seconds_bucket{le="10.0"} 3400.0
+rag_request_duration_seconds_bucket{le="+Inf"} 3400.0
+rag_request_duration_seconds_count 3400.0
+rag_request_duration_seconds_sum 73.56994203703653
+# HELP rag_request_duration_seconds_created HTTP completion
+# TYPE rag_request_duration_seconds_created gauge
+rag_request_duration_seconds_created 1.7978609219059868e+09
+# HELP rag_inflight Active HTTP requests
+# TYPE rag_inflight gauge
+rag_inflight 1.0
+# HELP rag_stage_duration_seconds Stage duration
+# TYPE rag_stage_duration_seconds histogram
+rag_stage_duration_seconds_bucket{le="0.0001",stage="tokenizer"} 0.0
+rag_stage_duration_seconds_bucket{le="0.0005",stage="tokenizer"} 3139.0
+rag_stage_duration_seconds_bucket{le="0.001",stage="tokenizer"} 3380.0
+rag_stage_duration_seconds_bucket{le="0.002",stage="tokenizer"} 3398.0
+rag_stage_duration_seconds_bucket{le="0.005",stage="tokenizer"} 3399.0
+rag_stage_duration_seconds_bucket{le="0.01",stage="tokenizer"} 3399.0
+rag_stage_duration_seconds_bucket{le="0.02",stage="tokenizer"} 3399.0
+rag_stage_duration_seconds_bucket{le="0.05",stage="tokenizer"} 3399.0
+rag_stage_duration_seconds_bucket{le="0.1",stage="tokenizer"} 3399.0
+rag_stage_duration_seconds_bucket{le="0.25",stage="tokenizer"} 3399.0
+rag_stage_duration_seconds_bucket{le="0.5",stage="tokenizer"} 3399.0
+rag_stage_duration_seconds_bucket{le="1.0",stage="tokenizer"} 3399.0
+rag_stage_duration_seconds_bucket{le="2.0",stage="tokenizer"} 3399.0
+rag_stage_duration_seconds_bucket{le="5.0",stage="tokenizer"} 3399.0
+rag_stage_duration_seconds_bucket{le="+Inf",stage="tokenizer"} 3399.0
+rag_stage_duration_seconds_count{stage="tokenizer"} 3399.0
+rag_stage_duration_seconds_sum{stage="tokenizer"} 1.2590431852077018
+rag_stage_duration_seconds_bucket{le="0.0001",stage="queue"} 17.0
+rag_stage_duration_seconds_bucket{le="0.0005",stage="queue"} 41.0
+rag_stage_duration_seconds_bucket{le="0.001",stage="queue"} 68.0
+rag_stage_duration_seconds_bucket{le="0.002",stage="queue"} 122.0
+rag_stage_duration_seconds_bucket{le="0.005",stage="queue"} 2919.0
+rag_stage_duration_seconds_bucket{le="0.01",stage="queue"} 3388.0
+rag_stage_duration_seconds_bucket{le="0.02",stage="queue"} 3392.0
+rag_stage_duration_seconds_bucket{le="0.05",stage="queue"} 3397.0
+rag_stage_duration_seconds_bucket{le="0.1",stage="queue"} 3397.0
+rag_stage_duration_seconds_bucket{le="0.25",stage="queue"} 3397.0
+rag_stage_duration_seconds_bucket{le="0.5",stage="queue"} 3399.0
+rag_stage_duration_seconds_bucket{le="1.0",stage="queue"} 3399.0
+rag_stage_duration_seconds_bucket{le="2.0",stage="queue"} 3399.0
+rag_stage_duration_seconds_bucket{le="5.0",stage="queue"} 3399.0
+rag_stage_duration_seconds_bucket{le="+Inf",stage="queue"} 3399.0
+rag_stage_duration_seconds_count{stage="queue"} 3399.0
+rag_stage_duration_seconds_sum{stage="queue"} 13.2499484237851
+rag_stage_duration_seconds_bucket{le="0.0001",stage="embedding"} 0.0
+rag_stage_duration_seconds_bucket{le="0.0005",stage="embedding"} 0.0
+rag_stage_duration_seconds_bucket{le="0.001",stage="embedding"} 0.0
+rag_stage_duration_seconds_bucket{le="0.002",stage="embedding"} 0.0
+rag_stage_duration_seconds_bucket{le="0.005",stage="embedding"} 10.0
+rag_stage_duration_seconds_bucket{le="0.01",stage="embedding"} 2565.0
+rag_stage_duration_seconds_bucket{le="0.02",stage="embedding"} 3384.0
+rag_stage_duration_seconds_bucket{le="0.05",stage="embedding"} 3394.0
+rag_stage_duration_seconds_bucket{le="0.1",stage="embedding"} 3396.0
+rag_stage_duration_seconds_bucket{le="0.25",stage="embedding"} 3396.0
+rag_stage_duration_seconds_bucket{le="0.5",stage="embedding"} 3399.0
+rag_stage_duration_seconds_bucket{le="1.0",stage="embedding"} 3399.0
+rag_stage_duration_seconds_bucket{le="2.0",stage="embedding"} 3399.0
+rag_stage_duration_seconds_bucket{le="5.0",stage="embedding"} 3399.0
+rag_stage_duration_seconds_bucket{le="+Inf",stage="embedding"} 3399.0
+rag_stage_duration_seconds_count{stage="embedding"} 3399.0
+rag_stage_duration_seconds_sum{stage="embedding"} 31.105572898857645
+rag_stage_duration_seconds_bucket{le="0.0001",stage="pool"} 3394.0
+rag_stage_duration_seconds_bucket{le="0.0005",stage="pool"} 3394.0
+rag_stage_duration_seconds_bucket{le="0.001",stage="pool"} 3394.0
+rag_stage_duration_seconds_bucket{le="0.002",stage="pool"} 3394.0
+rag_stage_duration_seconds_bucket{le="0.005",stage="pool"} 3396.0
+rag_stage_duration_seconds_bucket{le="0.01",stage="pool"} 3398.0
+rag_stage_duration_seconds_bucket{le="0.02",stage="pool"} 3399.0
+rag_stage_duration_seconds_bucket{le="0.05",stage="pool"} 3399.0
+rag_stage_duration_seconds_bucket{le="0.1",stage="pool"} 3399.0
+rag_stage_duration_seconds_bucket{le="0.25",stage="pool"} 3399.0
+rag_stage_duration_seconds_bucket{le="0.5",stage="pool"} 3399.0
+rag_stage_duration_seconds_bucket{le="1.0",stage="pool"} 3399.0
+rag_stage_duration_seconds_bucket{le="2.0",stage="pool"} 3399.0
+rag_stage_duration_seconds_bucket{le="5.0",stage="pool"} 3399.0
+rag_stage_duration_seconds_bucket{le="+Inf",stage="pool"} 3399.0
+rag_stage_duration_seconds_count{stage="pool"} 3399.0
+rag_stage_duration_seconds_sum{stage="pool"} 0.08393129015894374
+rag_stage_duration_seconds_bucket{le="0.0001",stage="sql"} 0.0
+rag_stage_duration_seconds_bucket{le="0.0005",stage="sql"} 0.0
+rag_stage_duration_seconds_bucket{le="0.001",stage="sql"} 0.0
+rag_stage_duration_seconds_bucket{le="0.002",stage="sql"} 0.0
+rag_stage_duration_seconds_bucket{le="0.005",stage="sql"} 776.0
+rag_stage_duration_seconds_bucket{le="0.01",stage="sql"} 2997.0
+rag_stage_duration_seconds_bucket{le="0.02",stage="sql"} 3399.0
+rag_stage_duration_seconds_bucket{le="0.05",stage="sql"} 3399.0
+rag_stage_duration_seconds_bucket{le="0.1",stage="sql"} 3399.0
+rag_stage_duration_seconds_bucket{le="0.25",stage="sql"} 3399.0
+rag_stage_duration_seconds_bucket{le="0.5",stage="sql"} 3399.0
+rag_stage_duration_seconds_bucket{le="1.0",stage="sql"} 3399.0
+rag_stage_duration_seconds_bucket{le="2.0",stage="sql"} 3399.0
+rag_stage_duration_seconds_bucket{le="5.0",stage="sql"} 3399.0
+rag_stage_duration_seconds_bucket{le="+Inf",stage="sql"} 3399.0
+rag_stage_duration_seconds_count{stage="sql"} 3399.0
+rag_stage_duration_seconds_sum{stage="sql"} 24.62633291592647
+rag_stage_duration_seconds_bucket{le="0.0001",stage="serialization"} 3394.0
+rag_stage_duration_seconds_bucket{le="0.0005",stage="serialization"} 3399.0
+rag_stage_duration_seconds_bucket{le="0.001",stage="serialization"} 3399.0
+rag_stage_duration_seconds_bucket{le="0.002",stage="serialization"} 3399.0
+rag_stage_duration_seconds_bucket{le="0.005",stage="serialization"} 3399.0
+rag_stage_duration_seconds_bucket{le="0.01",stage="serialization"} 3399.0
+rag_stage_duration_seconds_bucket{le="0.02",stage="serialization"} 3399.0
+rag_stage_duration_seconds_bucket{le="0.05",stage="serialization"} 3399.0
+rag_stage_duration_seconds_bucket{le="0.1",stage="serialization"} 3399.0
+rag_stage_duration_seconds_bucket{le="0.25",stage="serialization"} 3399.0
+rag_stage_duration_seconds_bucket{le="0.5",stage="serialization"} 3399.0
+rag_stage_duration_seconds_bucket{le="1.0",stage="serialization"} 3399.0
+rag_stage_duration_seconds_bucket{le="2.0",stage="serialization"} 3399.0
+rag_stage_duration_seconds_bucket{le="5.0",stage="serialization"} 3399.0
+rag_stage_duration_seconds_bucket{le="+Inf",stage="serialization"} 3399.0
+rag_stage_duration_seconds_count{stage="serialization"} 3399.0
+rag_stage_duration_seconds_sum{stage="serialization"} 0.1220218509552069
+# HELP rag_stage_duration_seconds_created Stage duration
+# TYPE rag_stage_duration_seconds_created gauge
+rag_stage_duration_seconds_created{stage="tokenizer"} 1.7978609322928267e+09
+rag_stage_duration_seconds_created{stage="queue"} 1.7978609322928534e+09
+rag_stage_duration_seconds_created{stage="embedding"} 1.7978609322928672e+09
+rag_stage_duration_seconds_created{stage="pool"} 1.7978609322928793e+09
+rag_stage_duration_seconds_created{stage="sql"} 1.797860932292891e+09
+rag_stage_duration_seconds_created{stage="serialization"} 1.7978609322929025e+09
+# HELP rag_errors_total Dependency failures
+# TYPE rag_errors_total counter
+# HELP rag_pool_used Checked out connections
+# TYPE rag_pool_used gauge
+rag_pool_used 0.0
+# HELP rag_truncations_total Truncated query inputs
+# TYPE rag_truncations_total counter
+rag_truncations_total 0.0
+# HELP rag_truncations_created Truncated query inputs
+# TYPE rag_truncations_created gauge
+rag_truncations_created 1.7978609219060447e+09
+# HELP rag_model_memory_bytes Process peak device memory
+# TYPE rag_model_memory_bytes gauge
+rag_model_memory_bytes{kind="peak_allocated"} 5.39528192e+08
+rag_model_memory_bytes{kind="peak_reserved"} 5.53648128e+08
