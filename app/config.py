@@ -37,6 +37,7 @@ class Settings:
     test_delay: int = number("TEST_EMBEDDING_DELAY_MS", 0)
     diagnostics: bool = os.getenv("BENCH_TIMINGS") == "1"
 
+    generator: bool = os.getenv("GENERATOR_ENABLED") == "1"
     reranker: str = os.getenv("RERANKER", "off")
     candidate_depth: int = number("CANDIDATE_DEPTH", 0)
     pair_batch: int = number("RERANK_BATCH", 8)
@@ -44,6 +45,8 @@ class Settings:
     test_rank_failure: bool = os.getenv("TEST_RERANK_FAILURE") == "1"
 
     def __post_init__(self):
+        if self.generator and self.mode != "deployed":
+            raise ValueError("Generation requires authenticated deployed mode")
         if (self.reranker not in ("off", "bge") or self.pair_batch not in (1, 8)
                 or self.candidate_depth not in (0, 10, 20)
                 or self.reranker == "bge" and (not self.candidate_depth or self.provider != "e5")

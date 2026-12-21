@@ -1,0 +1,25 @@
+{
+  "answers": [
+    {
+      "answer": "blue [abcdefabcdef]",
+      "finish_reason": "stop",
+      "usage": {
+        "completion_tokens": 6,
+        "prompt_tokens": 157,
+        "total_tokens": 163
+      }
+    },
+    {
+      "answer": "\u0e2a\u0e35\u0e1f\u0e49\u0e32 [abcdefabcdef]",
+      "finish_reason": "stop",
+      "usage": {
+        "completion_tokens": 9,
+        "prompt_tokens": 165,
+        "total_tokens": 174
+      }
+    }
+  ],
+  "initial_probe": "transport unavailable during initial FlashInfer autotuning; wait for /health before testing",
+  "revision": "cdbee75f17c01a7cc42f958dc650907174af0554",
+  "template_sha256": "64f85b198065d0fba2a81f37e10ed68161ce2c19a754c7100e67e0ca2ee9c326"
+}

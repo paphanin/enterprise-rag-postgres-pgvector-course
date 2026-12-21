@@ -6,5 +6,6 @@ RUN pip install --no-cache-dir --no-deps -r requirements.txt && pip check
 COPY app ./app
 COPY tests ./tests
 COPY bench ./bench
+COPY scripts ./scripts
 USER 10001:10001
 CMD ["uvicorn","app.main:app","--host","0.0.0.0","--port","8000","--no-access-log","--no-server-header"]

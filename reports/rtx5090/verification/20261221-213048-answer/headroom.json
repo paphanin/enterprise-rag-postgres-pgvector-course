@@ -1,0 +1,11 @@
+{
+  "free_mib": {
+    "G0": 28525,
+    "G1": 27430,
+    "after_release": 29634,
+    "idle": 29634
+  },
+  "generator_kv_bytes": 4294967296,
+  "input_digest": "8b9a5d6c3993e8da8bcc72d1a3b71e0b5a76ba8ceeda9a3415a70aab5135fc27",
+  "minimum_free_before_load_mib": 20480
+}

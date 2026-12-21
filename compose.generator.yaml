@@ -1,0 +1,62 @@
+# Local opt-in. No publicly bound port. The generator stays separate from the API.
+services:
+  generator:
+    image: vllm/vllm-openai:v0.30.0@sha256:8a69ffad015f138d7170c4ddc429e230a3bc1c1719f67e14324749df200a4b90
+    volumes:
+      - type: bind
+        source: ${MODEL_CACHE_PATH:?Provide the verified model cache}/cdbee75f17c01a7cc42f958dc650907174af0554
+        target: /model
+        read_only: true
+      - engine_cache:/root/.cache
+    environment:
+      HF_HUB_OFFLINE: "1"
+      VLLM_NO_USAGE_STATS: "1"
+      DO_NOT_TRACK: "1"
+      OMP_NUM_THREADS: "4"
+      TOKENIZERS_PARALLELISM: "false"
+    command:
+      - /model
+      - --served-model-name
+      - rag-qwen
+      - --host
+      - 0.0.0.0
+      - --port
+      - "8000"
+      - --dtype
+      - bfloat16
+      - --generation-config
+      - vllm
+      - --max-model-len
+      - "2048"
+      - --max-num-batched-tokens
+      - "2048"
+      - --max-num-seqs
+      - "${GEN_SEQUENCES:-10}"
+      - --kv-cache-memory-bytes
+      - "4294967296"
+      - --seed
+      - "5090"
+      - --enforce-eager
+      - --no-enable-prefix-caching
+      - --no-enable-log-requests
+      - --disable-uvicorn-access-log
+    shm_size: 1gb
+    stop_grace_period: 30s
+    ports:
+      - "127.0.0.1::8000"
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              count: 1
+              capabilities: [gpu]
+  api:
+    environment:
+      APP_MODE: deployed
+      INGEST_URL: ""
+      TENANT_TOKENS: ${TENANT_TOKENS:?Supply the private tenant mapping}
+      BENCH_TIMINGS: "0"
+      GENERATOR_ENABLED: "1"
+volumes:
+  engine_cache: {}

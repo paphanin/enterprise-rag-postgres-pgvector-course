@@ -1,0 +1,21 @@
+{
+  "checked_flags": [
+    "--served-model-name",
+    "--host",
+    "--port",
+    "--dtype",
+    "--generation-config",
+    "--max-model-len",
+    "--max-num-batched-tokens",
+    "--max-num-seqs",
+    "--kv-cache-memory-bytes",
+    "--seed",
+    "--enforce-eager",
+    "--no-enable-prefix-caching",
+    "--no-enable-log-requests",
+    "--disable-uvicorn-access-log"
+  ],
+  "free_mib": 29467,
+  "help_sha256": "3073d6bc0444950e8c8d1af2f1a36cc3b0793b48e53f72b605724d0c9a30baed",
+  "image": "vllm/vllm-openai:v0.30.0@sha256:8a69ffad015f138d7170c4ddc429e230a3bc1c1719f67e14324749df200a4b90"
+}

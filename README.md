@@ -135,9 +135,10 @@ See [Production checklist](docs/production-checklist.md).
 
 ## Testing
 
-Run dependency-light unit tests:
+Install the CPU dependencies in a Python 3.12 virtual environment and run the tests.
 
 ```bash
+python -m pip install -r requirements.txt
 python -m unittest discover -s tests -v
 ```
 
@@ -168,12 +169,20 @@ The default course and CI stay offline with respect to model downloads.
 | `make bench-phase1` | Full real CPU/GPU indexing, retrieval quality and paired HTTP runs. `make load` and `make eval-real` run this same complete experiment |
 | `make smoke-phase2` | Test reranker ordering, deadlines, fallback, metrics and the course API without weights |
 | `make bench-phase2 P1_RUN=<id>` | Verify and restore a sealed Phase 1 index. Run fixed-candidate and HTTP reranking comparisons |
+| `make smoke-phase3` | Exercise streaming, citations, faults and the inference-free course |
+| `make bench-phase3 P1_RUN=<id> P2_RUN=<id>` | Verify both precursors and run isolated scheduling, live RAG and delivery tests |
+| `make bench-5090` | Run all phases in order. Supply a contiguous prefix of P1_RUN, P2_RUN, P3_RUN to verify and skip completed runs |
 | `make demo-up` and `make demo-down` | Start or stop the private CPU teaching demo |
 
 A benchmark requires a clean local commit. Its unique directory under
 `reports/rtx5090/phase-1/` includes the source revision, input hashes, test results,
 compressed per-request data, frozen index, quality tables, report and decision.
 Only verified, passing selections can be used as baselines.
+
+See [local generation](docs/generation.md) for the opt-in authenticated service,
+protocol and exact resume commands. Rejected model outputs never receive success
+credit. [Scoring and limitations](docs/grounding.md) explain why a valid citation
+alone does not demonstrate factual support.
 
 ## Contributing
 

@@ -15,6 +15,7 @@ from psycopg_pool import PoolTimeout, TooManyRequests
 from pydantic import BaseModel, ConfigDict, Field
 
 from app import monitor
+from app.answer import AnswerService, router
 from app.config import settings
 from app.db import pool, ready
 from app.dispatch import Busy, EncoderQueue
@@ -46,10 +47,13 @@ async def lifespan(app: FastAPI):
     queue = EncoderQueue(provider, settings.capacity, settings.batch, settings.test_delay)
     app.state.encoder = queue
     app.state.ranker = build_ranker()
+    app.state.answers = AnswerService(search_rows) if settings.generator else None
     pool.open(wait=False)
     try:
         yield
     finally:
+        if app.state.answers:
+            await app.state.answers.close()
         if app.state.ranker:
             app.state.ranker.close()
         queue.close()
@@ -59,6 +63,7 @@ async def lifespan(app: FastAPI):
 app = FastAPI(title="Enterprise RAG with PostgreSQL and pgvector", lifespan=lifespan,
               openapi_url="/openapi.json" if settings.mode == "teaching" else None)
 app.add_middleware(monitor.Monitoring)
+app.include_router(router)
 peak = Gauge("rag_model_memory_bytes", "Process peak device memory", ["kind"])
 admission = threading.BoundedSemaphore(settings.capacity)
 
@@ -176,6 +181,8 @@ def search_rows(request, body, tenant_id, deadline):
         stage = "sql"
         depth = max(settings.candidate_depth, body.limit)
         rows = read(tenant_id, body.query, depth, vector, encoder.provider.name, deadline, timings)
+        if request.url.path == "/answer":
+            timings["candidates"] = [r["document_id"] for r in rows]
         # read() returns after both the transaction and pool lease have ended.
         ranker = request.app.state.ranker
         if ranker:
