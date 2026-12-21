@@ -150,6 +150,9 @@ python -m compileall app tests
 
 ## Building and Benchmarking a Reliable Multilingual RAG System on a Single GPU
 
+The [RTX 5090 results](reports/rtx5090/summary.md) link the three local checkpoints,
+raw measurements, rejected configurations and unresolved grounding cases.
+
 See the [benchmark runbook](docs/benchmark.md) for the exact model cache,
 device preflight, measurement protocol, monitoring queries and teardown.
 The [storage guide](docs/storage.md) covers upgrades from the original data volume.
@@ -158,7 +161,8 @@ Hosting is optional and the [cost ledger](docs/costs.md) contains projections.
 
 Run from the repository root with Python 3.12 and Docker Compose. In WSL with
 Docker Desktop integration disabled, append `PYTHON=python.exe` to make calls.
-The default course and CI stay offline with respect to model downloads.
+For the smoke tests, point `PYTHON` at a Python 3.12 environment with
+`requirements.txt` installed. The default course and CI need no model downloads.
 
 | Command | Scope |
 | --- | --- |
