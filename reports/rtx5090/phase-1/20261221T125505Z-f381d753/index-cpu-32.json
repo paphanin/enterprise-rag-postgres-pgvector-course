@@ -1,0 +1,35 @@
+{
+  "batch": 32,
+  "board_peak_mib_including_load": 2621.0,
+  "chunks": 1024,
+  "chunks_s": 68.1738009830796,
+  "counts": {
+    "32": 32
+  },
+  "device": "cpu",
+  "embedding_s": 15.020432852998056,
+  "index_s": 15.71325309799795,
+  "load_s": 2.18572227599725,
+  "peak_rss_kib": 2352812,
+  "repeat": {
+    "batch": 32,
+    "chunks": 1024,
+    "chunks_s": 66.2540124572666,
+    "counts": {
+      "32": 32
+    },
+    "device": "cpu",
+    "embedding_s": 15.455667695001466,
+    "index_s": 15.847251172999677,
+    "peak_rss_kib": 2368404,
+    "tokens": 68129,
+    "tokens_s": 4408.026967481558,
+    "truncations": 10,
+    "write_s": 0.391572771997744
+  },
+  "snapshot": "b210bfad8c840b7d5fa41f4b7213d94b306fcdf34b15771b44be5a66e4736903",
+  "tokens": 68129,
+  "tokens_s": 4535.754772633038,
+  "truncations": 10,
+  "write_s": 0.6928091379995749
+}

@@ -1,0 +1,31 @@
+{
+  "bf16": true,
+  "cuda": "13.0",
+  "cuda_diagnostic_interval_ms": 459.3702697753906,
+  "device": "cuda",
+  "gpu": "NVIDIA GeForce RTX 5090",
+  "known_retrieval": true,
+  "load_s": 4.059920056999545,
+  "memory": [
+    31781289984,
+    34190458880
+  ],
+  "model": "intfloat/multilingual-e5-small@614241f622f53c4eeff9890bdc4f31cfecc418b3:mean-l2-v1",
+  "os": "Linux-6.6.87.2-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+  "packages": {
+    "fastapi": "0.136.3",
+    "numpy": "2.2.6",
+    "pgvector": "0.5.1",
+    "psycopg": "3.3.10",
+    "tokenizers": "0.23.2",
+    "torch": "2.13.0+cu130",
+    "transformers": "5.17.0",
+    "uvicorn": "0.53.0"
+  },
+  "peak_allocated": 504783872,
+  "peak_reserved": 517996544,
+  "precision": "fp32",
+  "python": "3.12.3",
+  "tf32": false,
+  "threads": 4
+}

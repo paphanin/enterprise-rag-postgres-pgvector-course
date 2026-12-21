@@ -1,0 +1,2432 @@
+{
+  "cases": [
+    {
+      "direction": "en-en",
+      "expected": [
+        "4d5f5d28-5eaa-5b32-b2dc-9c9f171ed5e2"
+      ],
+      "group": "wallet",
+      "id": "wallet-en",
+      "kind": "paraphrase",
+      "rankings": {
+        "hybrid": [
+          {
+            "document_id": "4d5f5d28-5eaa-5b32-b2dc-9c9f171ed5e2",
+            "score": 0.01639344262295082
+          },
+          {
+            "document_id": "affdbef8-7d94-57f1-b6d7-65050f8ccb64",
+            "score": 0.016129032258064516
+          },
+          {
+            "document_id": "b759c91c-b7e5-569e-b1a4-0665239264d4",
+            "score": 0.015873015873015872
+          },
+          {
+            "document_id": "8d2f0e93-d572-5bf0-9bb2-c1b05fb7e006",
+            "score": 0.015625
+          },
+          {
+            "document_id": "2752a8ff-8f5b-5c53-8bc5-35e68dfdcf73",
+            "score": 0.015384615384615385
+          }
+        ],
+        "keyword": [],
+        "vector": [
+          {
+            "document_id": "4d5f5d28-5eaa-5b32-b2dc-9c9f171ed5e2",
+            "score": 0.01639344262295082
+          },
+          {
+            "document_id": "affdbef8-7d94-57f1-b6d7-65050f8ccb64",
+            "score": 0.016129032258064516
+          },
+          {
+            "document_id": "b759c91c-b7e5-569e-b1a4-0665239264d4",
+            "score": 0.015873015873015872
+          },
+          {
+            "document_id": "8d2f0e93-d572-5bf0-9bb2-c1b05fb7e006",
+            "score": 0.015625
+          },
+          {
+            "document_id": "2752a8ff-8f5b-5c53-8bc5-35e68dfdcf73",
+            "score": 0.015384615384615385
+          }
+        ]
+      },
+      "rationale": "The replacement window is specific to rooftop passes."
+    },
+    {
+      "direction": "th-en",
+      "expected": [
+        "4d5f5d28-5eaa-5b32-b2dc-9c9f171ed5e2"
+      ],
+      "group": "wallet",
+      "id": "wallet-th",
+      "kind": "paraphrase",
+      "rankings": {
+        "hybrid": [
+          {
+            "document_id": "73e3ae26-715d-52fe-8311-e53a395f8534",
+            "score": 0.01639344262295082
+          },
+          {
+            "document_id": "f7e8904f-5eea-536b-986e-8771738a4cc5",
+            "score": 0.016129032258064516
+          },
+          {
+            "document_id": "8c049ee9-450c-56db-ba8e-95662c6dc1d1",
+            "score": 0.015873015873015872
+          },
+          {
+            "document_id": "6b515dce-e6bd-5e35-8fb0-e3c575adddee",
+            "score": 0.015625
+          },
+          {
+            "document_id": "6a167db4-c52b-5717-ad7c-2a070bfcf257",
+            "score": 0.015384615384615385
+          }
+        ],
+        "keyword": [],
+        "vector": [
+          {
+            "document_id": "73e3ae26-715d-52fe-8311-e53a395f8534",
+            "score": 0.01639344262295082
+          },
+          {
+            "document_id": "f7e8904f-5eea-536b-986e-8771738a4cc5",
+            "score": 0.016129032258064516
+          },
+          {
+            "document_id": "8c049ee9-450c-56db-ba8e-95662c6dc1d1",
+            "score": 0.015873015873015872
+          },
+          {
+            "document_id": "6b515dce-e6bd-5e35-8fb0-e3c575adddee",
+            "score": 0.015625
+          },
+          {
+            "document_id": "6a167db4-c52b-5717-ad7c-2a070bfcf257",
+            "score": 0.015384615384615385
+          }
+        ]
+      },
+      "rationale": "The replacement window is specific to rooftop passes."
+    },
+    {
+      "direction": "en-en",
+      "expected": [],
+      "group": "wallet",
+      "id": "wallet-other",
+      "kind": "cross-tenant",
+      "rankings": {
+        "hybrid": [
+          {
+            "document_id": "25034d88-ec97-5610-b41c-ec0113ded5cf",
+            "score": 0.01639344262295082
+          },
+          {
+            "document_id": "51a7a35d-9a2b-5e85-846e-893c9415154e",
+            "score": 0.016129032258064516
+          },
+          {
+            "document_id": "81e1e441-5990-58da-aa67-2f5325b03994",
+            "score": 0.015873015873015872
+          },
+          {
+            "document_id": "05b86784-47d9-5c2f-a0ca-ca91bcfb23c7",
+            "score": 0.015625
+          },
+          {
+            "document_id": "fd73446c-9880-5786-9844-f0260c05d5f0",
+            "score": 0.015384615384615385
+          }
+        ],
+        "keyword": [],
+        "vector": [
+          {
+            "document_id": "25034d88-ec97-5610-b41c-ec0113ded5cf",
+            "score": 0.01639344262295082
+          },
+          {
+            "document_id": "51a7a35d-9a2b-5e85-846e-893c9415154e",
+            "score": 0.016129032258064516
+          },
+          {
+            "document_id": "81e1e441-5990-58da-aa67-2f5325b03994",
+            "score": 0.015873015873015872
+          },
+          {
+            "document_id": "05b86784-47d9-5c2f-a0ca-ca91bcfb23c7",
+            "score": 0.015625
+          },
+          {
+            "document_id": "fd73446c-9880-5786-9844-f0260c05d5f0",
+            "score": 0.015384615384615385
+          }
+        ]
+      },
+      "rationale": "The labelled source belongs exclusively to the other tenant."
+    },
+    {
+      "direction": "en-en",
+      "expected": [
+        "7ec58fc1-d62a-5567-9d8c-6a2d839f9200"
+      ],
+      "group": "lantern",
+      "id": "lantern-en",
+      "kind": "lexical",
+      "rankings": {
+        "hybrid": [
+          {
+            "document_id": "7ec58fc1-d62a-5567-9d8c-6a2d839f9200",
+            "score": 0.03278688524590164
+          },
+          {
+            "document_id": "0971d045-7a69-52a1-a768-f1f4d794e9d3",
+            "score": 0.016129032258064516
+          },
+          {
+            "document_id": "01ac6051-6802-53da-9526-49b58a3e9832",
+            "score": 0.015873015873015872
+          },
+          {
+            "document_id": "4fd4de08-3f52-5aee-874a-30522626b62b",
+            "score": 0.015625
+          },
+          {
+            "document_id": "d6cd5415-fdc2-53ab-92b1-fedb0c24d3ee",
+            "score": 0.015384615384615385
+          }
+        ],
+        "keyword": [
+          {
+            "document_id": "7ec58fc1-d62a-5567-9d8c-6a2d839f9200",
+            "score": 0.01639344262295082
+          }
+        ],
+        "vector": [
+          {
+            "document_id": "7ec58fc1-d62a-5567-9d8c-6a2d839f9200",
+            "score": 0.01639344262295082
+          },
+          {
+            "document_id": "0971d045-7a69-52a1-a768-f1f4d794e9d3",
+            "score": 0.016129032258064516
+          },
+          {
+            "document_id": "01ac6051-6802-53da-9526-49b58a3e9832",
+            "score": 0.015873015873015872
+          },
+          {
+            "document_id": "4fd4de08-3f52-5aee-874a-30522626b62b",
+            "score": 0.015625
+          },
+          {
+            "document_id": "d6cd5415-fdc2-53ab-92b1-fedb0c24d3ee",
+            "score": 0.015384615384615385
+          }
+        ]
+      },
+      "rationale": "The lodge notice gives the first sale date."
+    },
+    {
+      "direction": "th-en",
+      "expected": [
+        "7ec58fc1-d62a-5567-9d8c-6a2d839f9200"
+      ],
+      "group": "lantern",
+      "id": "lantern-th",
+      "kind": "lexical",
+      "rankings": {
+        "hybrid": [
+          {
+            "document_id": "7ec58fc1-d62a-5567-9d8c-6a2d839f9200",
+            "score": 0.01639344262295082
+          },
+          {
+            "document_id": "f5d4c684-82fd-5c5d-b755-3557a9764da2",
+            "score": 0.016129032258064516
+          },
+          {
+            "document_id": "6a9629dc-9d8a-507d-8263-e1338dad411e",
+            "score": 0.015873015873015872
+          },
+          {
+            "document_id": "6cf88279-938d-5b4b-bb20-458a81598faa",
+            "score": 0.015625
+          },
+          {
+            "document_id": "b644874b-12f8-55d9-88ad-2603f2acdb45",
+            "score": 0.015384615384615385
+          }
+        ],
+        "keyword": [],
+        "vector": [
+          {
+            "document_id": "7ec58fc1-d62a-5567-9d8c-6a2d839f9200",
+            "score": 0.01639344262295082
+          },
+          {
+            "document_id": "f5d4c684-82fd-5c5d-b755-3557a9764da2",
+            "score": 0.016129032258064516
+          },
+          {
+            "document_id": "6a9629dc-9d8a-507d-8263-e1338dad411e",
+            "score": 0.015873015873015872
+          },
+          {
+            "document_id": "6cf88279-938d-5b4b-bb20-458a81598faa",
+            "score": 0.015625
+          },
+          {
+            "document_id": "b644874b-12f8-55d9-88ad-2603f2acdb45",
+            "score": 0.015384615384615385
+          }
+        ]
+      },
+      "rationale": "The lodge notice gives the first sale date."
+    },
+    {
+      "direction": "en-en",
+      "expected": [],
+      "group": "lantern",
+      "id": "lantern-other",
+      "kind": "cross-tenant",
+      "rankings": {
+        "hybrid": [
+          {
+            "document_id": "c099c268-a574-5b11-82bb-79eae4f47598",
+            "score": 0.01639344262295082
+          },
+          {
+            "document_id": "63e6028c-74c9-5994-9b56-1e2ac3254c9e",
+            "score": 0.016129032258064516
+          },
+          {
+            "document_id": "7011ccea-7ee8-5509-b67c-cac2e52b06b3",
+            "score": 0.015873015873015872
+          },
+          {
+            "document_id": "7e8f1d8c-2b95-56ec-b2e4-200491cef1e7",
+            "score": 0.015625
+          },
+          {
+            "document_id": "5ccf6752-4793-533d-9ad8-cbc46bdd8b92",
+            "score": 0.015384615384615385
+          }
+        ],
+        "keyword": [],
+        "vector": [
+          {
+            "document_id": "c099c268-a574-5b11-82bb-79eae4f47598",
+            "score": 0.01639344262295082
+          },
+          {
+            "document_id": "63e6028c-74c9-5994-9b56-1e2ac3254c9e",
+            "score": 0.016129032258064516
+          },
+          {
+            "document_id": "7011ccea-7ee8-5509-b67c-cac2e52b06b3",
+            "score": 0.015873015873015872
+          },
+          {
+            "document_id": "7e8f1d8c-2b95-56ec-b2e4-200491cef1e7",
+            "score": 0.015625
+          },
+          {
+            "document_id": "5ccf6752-4793-533d-9ad8-cbc46bdd8b92",
+            "score": 0.015384615384615385
+          }
+        ]
+      },
+      "rationale": "The labelled source belongs exclusively to the other tenant."
+    },
+    {
+      "direction": "en-en",
+      "expected": [
+        "027ab66f-2b5f-569e-86fc-092c7ab6935c"
+      ],
+      "group": "honey",
+      "id": "honey-en",
+      "kind": "near-duplicate",
+      "rankings": {
+        "hybrid": [
+          {
+            "document_id": "027ab66f-2b5f-569e-86fc-092c7ab6935c",
+            "score": 0.01639344262295082
+          },
+          {
+            "document_id": "1cf58c0d-d165-5fb5-958e-6fb39dc0e888",
+            "score": 0.016129032258064516
+          },
+          {
+            "document_id": "088b0bcf-6e2f-5a65-8ace-a4ad56d02f26",
+            "score": 0.015873015873015872
+          },
+          {
+            "document_id": "eb77843d-82f2-5f79-b649-96b23d47d85d",
+            "score": 0.015625
+          },
+          {
+            "document_id": "59bf5e01-01b9-562a-9a3c-0865b8d6cbb2",
+            "score": 0.015384615384615385
+          }
+        ],
+        "keyword": [],
+        "vector": [
+          {
+            "document_id": "027ab66f-2b5f-569e-86fc-092c7ab6935c",
+            "score": 0.01639344262295082
+          },
+          {
+            "document_id": "1cf58c0d-d165-5fb5-958e-6fb39dc0e888",
+            "score": 0.016129032258064516
+          },
+          {
+            "document_id": "088b0bcf-6e2f-5a65-8ace-a4ad56d02f26",
+            "score": 0.015873015873015872
+          },
+          {
+            "document_id": "eb77843d-82f2-5f79-b649-96b23d47d85d",
+            "score": 0.015625
+          },
+          {
+            "document_id": "59bf5e01-01b9-562a-9a3c-0865b8d6cbb2",
+            "score": 0.015384615384615385
+          }
+        ]
+      },
+      "rationale": "Only the spring stall rate applies to this market."
+    },
+    {
+      "direction": "en-en",
+      "expected": [
+        "1cf58c0d-d165-5fb5-958e-6fb39dc0e888"
+      ],
+      "group": "jam",
+      "id": "jam-en",
+      "kind": "near-duplicate",
+      "rankings": {
+        "hybrid": [
+          {
+            "document_id": "1cf58c0d-d165-5fb5-958e-6fb39dc0e888",
+            "score": 0.01639344262295082
+          },
+          {
+            "document_id": "027ab66f-2b5f-569e-86fc-092c7ab6935c",
+            "score": 0.016129032258064516
+          },
+          {
+            "document_id": "923f94b4-f4ca-505d-8922-50ae952e34ad",
+            "score": 0.015873015873015872
+          },
+          {
+            "document_id": "15e0ea17-88a3-5cd4-addb-2193e7a650c3",
+            "score": 0.015625
+          },
+          {
+            "document_id": "eb238766-2efb-59ee-9e19-bdc77d992f22",
+            "score": 0.015384615384615385
+          }
+        ],
+        "keyword": [],
+        "vector": [
+          {
+            "document_id": "1cf58c0d-d165-5fb5-958e-6fb39dc0e888",
+            "score": 0.01639344262295082
+          },
+          {
+            "document_id": "027ab66f-2b5f-569e-86fc-092c7ab6935c",
+            "score": 0.016129032258064516
+          },
+          {
+            "document_id": "923f94b4-f4ca-505d-8922-50ae952e34ad",
+            "score": 0.015873015873015872
+          },
+          {
+            "document_id": "15e0ea17-88a3-5cd4-addb-2193e7a650c3",
+            "score": 0.015625
+          },
+          {
+            "document_id": "eb238766-2efb-59ee-9e19-bdc77d992f22",
+            "score": 0.015384615384615385
+          }
+        ]
+      },
+      "rationale": "The jam and honey stalls have different rates."
+    },
+    {
+      "direction": "en-en",
+      "expected": [
+        "0971d045-7a69-52a1-a768-f1f4d794e9d3"
+      ],
+      "group": "parade",
+      "id": "parade-en",
+      "kind": "distractor",
+      "rankings": {
+        "hybrid": [
+          {
+            "document_id": "0971d045-7a69-52a1-a768-f1f4d794e9d3",
+            "score": 0.01639344262295082
+          },
+          {
+            "document_id": "7ec58fc1-d62a-5567-9d8c-6a2d839f9200",
+            "score": 0.016129032258064516
+          },
+          {
+            "document_id": "4fd4de08-3f52-5aee-874a-30522626b62b",
+            "score": 0.015873015873015872
+          },
+          {
+            "document_id": "6a67b71b-afce-5516-80f9-3db9d5f913f2",
+            "score": 0.015625
+          },
+          {
+            "document_id": "91c67751-5b97-5d73-ac76-05b497d8de5c",
+            "score": 0.015384615384615385
+          }
+        ],
+        "keyword": [],
+        "vector": [
+          {
+            "document_id": "0971d045-7a69-52a1-a768-f1f4d794e9d3",
+            "score": 0.01639344262295082
+          },
+          {
+            "document_id": "7ec58fc1-d62a-5567-9d8c-6a2d839f9200",
+            "score": 0.016129032258064516
+          },
+          {
+            "document_id": "4fd4de08-3f52-5aee-874a-30522626b62b",
+            "score": 0.015873015873015872
+          },
+          {
+            "document_id": "6a67b71b-afce-5516-80f9-3db9d5f913f2",
+            "score": 0.015625
+          },
+          {
+            "document_id": "91c67751-5b97-5d73-ac76-05b497d8de5c",
+            "score": 0.015384615384615385
+          }
+        ]
+      },
+      "rationale": "The shuttle notice gives a frequency rather than a sale date."
+    },
+    {
+      "direction": "en-en",
+      "expected": [
+        "ece510c2-c1fa-5768-aca2-c6dca045a9e9"
+      ],
+      "group": "garden",
+      "id": "garden-en",
+      "kind": "paraphrase",
+      "rankings": {
+        "hybrid": [
+          {
+            "document_id": "ece510c2-c1fa-5768-aca2-c6dca045a9e9",
+            "score": 0.01639344262295082
+          },
+          {
+            "document_id": "01ac6051-6802-53da-9526-49b58a3e9832",
+            "score": 0.016129032258064516
+          },
+          {
+            "document_id": "25034d88-ec97-5610-b41c-ec0113ded5cf",
+            "score": 0.015873015873015872
+          },
+          {
+            "document_id": "335d5fae-3b9f-52ad-9cb2-c967f71105ac",
+            "score": 0.015625
+          },
+          {
+            "document_id": "3e08872c-8543-5101-9e7f-6caf63d1ad7d",
+            "score": 0.015384615384615385
+          }
+        ],
+        "keyword": [],
+        "vector": [
+          {
+            "document_id": "ece510c2-c1fa-5768-aca2-c6dca045a9e9",
+            "score": 0.01639344262295082
+          },
+          {
+            "document_id": "01ac6051-6802-53da-9526-49b58a3e9832",
+            "score": 0.016129032258064516
+          },
+          {
+            "document_id": "25034d88-ec97-5610-b41c-ec0113ded5cf",
+            "score": 0.015873015873015872
+          },
+          {
+            "document_id": "335d5fae-3b9f-52ad-9cb2-c967f71105ac",
+            "score": 0.015625
+          },
+          {
+            "document_id": "3e08872c-8543-5101-9e7f-6caf63d1ad7d",
+            "score": 0.015384615384615385
+          }
+        ]
+      },
+      "rationale": "The tin is designated for donations, not sales."
+    },
+    {
+      "direction": "en-en",
+      "expected": [
+        "d8ea76fc-40ad-594c-b053-693c5d3c9ae5"
+      ],
+      "group": "audio",
+      "id": "audio-en",
+      "kind": "lexical",
+      "rankings": {
+        "hybrid": [
+          {
+            "document_id": "d8ea76fc-40ad-594c-b053-693c5d3c9ae5",
+            "score": 0.01639344262295082
+          },
+          {
+            "document_id": "d2173059-0566-5c9f-87da-5c64d1e6ec9a",
+            "score": 0.016129032258064516
+          },
+          {
+            "document_id": "f2b01f76-ab23-54de-87e6-95c81c0e9c33",
+            "score": 0.015873015873015872
+          },
+          {
+            "document_id": "0f5230d7-2ea8-54fe-9ada-ede05db3d7cb",
+            "score": 0.015625
+          },
+          {
+            "document_id": "b0d380d2-e611-5417-bc0d-9a9b9e8f2671",
+            "score": 0.015384615384615385
+          }
+        ],
+        "keyword": [],
+        "vector": [
+          {
+            "document_id": "d8ea76fc-40ad-594c-b053-693c5d3c9ae5",
+            "score": 0.01639344262295082
+          },
+          {
+            "document_id": "d2173059-0566-5c9f-87da-5c64d1e6ec9a",
+            "score": 0.016129032258064516
+          },
+          {
+            "document_id": "f2b01f76-ab23-54de-87e6-95c81c0e9c33",
+            "score": 0.015873015873015872
+          },
+          {
+            "document_id": "0f5230d7-2ea8-54fe-9ada-ede05db3d7cb",
+            "score": 0.015625
+          },
+          {
+            "document_id": "b0d380d2-e611-5417-bc0d-9a9b9e8f2671",
+            "score": 0.015384615384615385
+          }
+        ]
+      },
+      "rationale": "The clocktower guide contains the language count."
+    },
+    {
+      "direction": "en-en",
+      "expected": [
+        "285a65ed-ffcc-561a-a981-13070420a1a0"
+      ],
+      "group": "rings",
+      "id": "rings-en",
+      "kind": "distractor",
+      "rankings": {
+        "hybrid": [
+          {
+            "document_id": "285a65ed-ffcc-561a-a981-13070420a1a0",
+            "score": 0.01639344262295082
+          },
+          {
+            "document_id": "d588e2cb-95f2-5e10-8c07-39036b2f440c",
+            "score": 0.016129032258064516
+          },
+          {
+            "document_id": "81e1e441-5990-58da-aa67-2f5325b03994",
+            "score": 0.015873015873015872
+          },
+          {
+            "document_id": "ce2f1af7-2acb-5bab-88eb-bf4c4dc0f654",
+            "score": 0.015625
+          },
+          {
+            "document_id": "91c67751-5b97-5d73-ac76-05b497d8de5c",
+            "score": 0.015384615384615385
+          }
+        ],
+        "keyword": [],
+        "vector": [
+          {
+            "document_id": "285a65ed-ffcc-561a-a981-13070420a1a0",
+            "score": 0.01639344262295082
+          },
+          {
+            "document_id": "d588e2cb-95f2-5e10-8c07-39036b2f440c",
+            "score": 0.016129032258064516
+          },
+          {
+            "document_id": "81e1e441-5990-58da-aa67-2f5325b03994",
+            "score": 0.015873015873015872
+          },
+          {
+            "document_id": "ce2f1af7-2acb-5bab-88eb-bf4c4dc0f654",
+            "score": 0.015625
+          },
+          {
+            "document_id": "91c67751-5b97-5d73-ac76-05b497d8de5c",
+            "score": 0.015384615384615385
+          }
+        ]
+      },
+      "rationale": "Only the duration of the class is requested."
+    },
+    {
+      "direction": "th-th",
+      "expected": [
+        "73e3ae26-715d-52fe-8311-e53a395f8534"
+      ],
+      "group": "kites",
+      "id": "kites-th",
+      "kind": "paraphrase",
+      "rankings": {
+        "hybrid": [
+          {
+            "document_id": "73e3ae26-715d-52fe-8311-e53a395f8534",
+            "score": 0.01639344262295082
+          },
+          {
+            "document_id": "d2f5c8a6-6f9f-5c6c-ba17-7a27d9fc2af0",
+            "score": 0.016129032258064516
+          },
+          {
+            "document_id": "89fa15c6-2d49-5418-91a3-2d7e105af5a3",
+            "score": 0.015873015873015872
+          },
+          {
+            "document_id": "f7e8904f-5eea-536b-986e-8771738a4cc5",
+            "score": 0.015625
+          },
+          {
+            "document_id": "6b515dce-e6bd-5e35-8fb0-e3c575adddee",
+            "score": 0.015384615384615385
+          }
+        ],
+        "keyword": [],
+        "vector": [
+          {
+            "document_id": "73e3ae26-715d-52fe-8311-e53a395f8534",
+            "score": 0.01639344262295082
+          },
+          {
+            "document_id": "d2f5c8a6-6f9f-5c6c-ba17-7a27d9fc2af0",
+            "score": 0.016129032258064516
+          },
+          {
+            "document_id": "89fa15c6-2d49-5418-91a3-2d7e105af5a3",
+            "score": 0.015873015873015872
+          },
+          {
+            "document_id": "f7e8904f-5eea-536b-986e-8771738a4cc5",
+            "score": 0.015625
+          },
+          {
+            "document_id": "6b515dce-e6bd-5e35-8fb0-e3c575adddee",
+            "score": 0.015384615384615385
+          }
+        ]
+      },
+      "rationale": "The blue booth distributes repair paper."
+    },
+    {
+      "direction": "en-th",
+      "expected": [
+        "73e3ae26-715d-52fe-8311-e53a395f8534"
+      ],
+      "group": "kites",
+      "id": "kites-en",
+      "kind": "paraphrase",
+      "rankings": {
+        "hybrid": [
+          {
+            "document_id": "9ef63a1d-7da3-5690-b5ae-f9b29a54c6ac",
+            "score": 0.01639344262295082
+          },
+          {
+            "document_id": "73e3ae26-715d-52fe-8311-e53a395f8534",
+            "score": 0.016129032258064516
+          },
+          {
+            "document_id": "affdbef8-7d94-57f1-b6d7-65050f8ccb64",
+            "score": 0.015873015873015872
+          },
+          {
+            "document_id": "6d47b64b-b72f-5ce0-90dd-18565c873438",
+            "score": 0.015625
+          },
+          {
+            "document_id": "327dd20b-2671-5138-b08a-bd7c40492bf4",
+            "score": 0.015384615384615385
+          }
+        ],
+        "keyword": [],
+        "vector": [
+          {
+            "document_id": "9ef63a1d-7da3-5690-b5ae-f9b29a54c6ac",
+            "score": 0.01639344262295082
+          },
+          {
+            "document_id": "73e3ae26-715d-52fe-8311-e53a395f8534",
+            "score": 0.016129032258064516
+          },
+          {
+            "document_id": "affdbef8-7d94-57f1-b6d7-65050f8ccb64",
+            "score": 0.015873015873015872
+          },
+          {
+            "document_id": "6d47b64b-b72f-5ce0-90dd-18565c873438",
+            "score": 0.015625
+          },
+          {
+            "document_id": "327dd20b-2671-5138-b08a-bd7c40492bf4",
+            "score": 0.015384615384615385
+          }
+        ]
+      },
+      "rationale": "The blue booth distributes repair paper."
+    },
+    {
+      "direction": "th-th",
+      "expected": [],
+      "group": "kites",
+      "id": "kites-other",
+      "kind": "cross-tenant",
+      "rankings": {
+        "hybrid": [
+          {
+            "document_id": "6cf88279-938d-5b4b-bb20-458a81598faa",
+            "score": 0.01639344262295082
+          },
+          {
+            "document_id": "f5d4c684-82fd-5c5d-b755-3557a9764da2",
+            "score": 0.016129032258064516
+          },
+          {
+            "document_id": "d3acc57d-103e-5593-92b3-9f6575e4664e",
+            "score": 0.015873015873015872
+          },
+          {
+            "document_id": "020d1558-2558-51e3-8d83-325bc4d2f2e4",
+            "score": 0.015625
+          },
+          {
+            "document_id": "4b8ab341-58a7-5359-bb8d-9c9597a3b087",
+            "score": 0.015384615384615385
+          }
+        ],
+        "keyword": [],
+        "vector": [
+          {
+            "document_id": "6cf88279-938d-5b4b-bb20-458a81598faa",
+            "score": 0.01639344262295082
+          },
+          {
+            "document_id": "f5d4c684-82fd-5c5d-b755-3557a9764da2",
+            "score": 0.016129032258064516
+          },
+          {
+            "document_id": "d3acc57d-103e-5593-92b3-9f6575e4664e",
+            "score": 0.015873015873015872
+          },
+          {
+            "document_id": "020d1558-2558-51e3-8d83-325bc4d2f2e4",
+            "score": 0.015625
+          },
+          {
+            "document_id": "4b8ab341-58a7-5359-bb8d-9c9597a3b087",
+            "score": 0.015384615384615385
+          }
+        ]
+      },
+      "rationale": "The labelled source belongs exclusively to the other tenant."
+    },
+    {
+      "direction": "th-th",
+      "expected": [
+        "f5d4c684-82fd-5c5d-b755-3557a9764da2"
+      ],
+      "group": "pond",
+      "id": "pond-th",
+      "kind": "lexical",
+      "rankings": {
+        "hybrid": [
+          {
+            "document_id": "f5d4c684-82fd-5c5d-b755-3557a9764da2",
+            "score": 0.01639344262295082
+          },
+          {
+            "document_id": "4b8ab341-58a7-5359-bb8d-9c9597a3b087",
+            "score": 0.016129032258064516
+          },
+          {
+            "document_id": "6a9629dc-9d8a-507d-8263-e1338dad411e",
+            "score": 0.015873015873015872
+          },
+          {
+            "document_id": "f3f75f99-2e84-5641-be44-e3168e2326f5",
+            "score": 0.015625
+          },
+          {
+            "document_id": "9c2efb3b-f9e5-595f-be70-839c9d363be8",
+            "score": 0.015384615384615385
+          }
+        ],
+        "keyword": [],
+        "vector": [
+          {
+            "document_id": "f5d4c684-82fd-5c5d-b755-3557a9764da2",
+            "score": 0.01639344262295082
+          },
+          {
+            "document_id": "4b8ab341-58a7-5359-bb8d-9c9597a3b087",
+            "score": 0.016129032258064516
+          },
+          {
+            "document_id": "6a9629dc-9d8a-507d-8263-e1338dad411e",
+            "score": 0.015873015873015872
+          },
+          {
+            "document_id": "f3f75f99-2e84-5641-be44-e3168e2326f5",
+            "score": 0.015625
+          },
+          {
+            "document_id": "9c2efb3b-f9e5-595f-be70-839c9d363be8",
+            "score": 0.015384615384615385
+          }
+        ]
+      },
+      "rationale": "The time belongs to the painting activity."
+    },
+    {
+      "direction": "en-th",
+      "expected": [
+        "f5d4c684-82fd-5c5d-b755-3557a9764da2"
+      ],
+      "group": "pond",
+      "id": "pond-en",
+      "kind": "lexical",
+      "rankings": {
+        "hybrid": [
+          {
+            "document_id": "7ec58fc1-d62a-5567-9d8c-6a2d839f9200",
+            "score": 0.01639344262295082
+          },
+          {
+            "document_id": "13b96179-52f9-56f1-8602-22e42993eaee",
+            "score": 0.016129032258064516
+          },
+          {
+            "document_id": "0fa78253-1bb7-591b-85db-f37ffafcea62",
+            "score": 0.015873015873015872
+          },
+          {
+            "document_id": "e5b91490-7adf-5570-9257-a0d9bacba3f1",
+            "score": 0.015625
+          },
+          {
+            "document_id": "42d6872c-49bf-5357-9d74-c8fe1169efcf",
+            "score": 0.015384615384615385
+          }
+        ],
+        "keyword": [],
+        "vector": [
+          {
+            "document_id": "7ec58fc1-d62a-5567-9d8c-6a2d839f9200",
+            "score": 0.01639344262295082
+          },
+          {
+            "document_id": "13b96179-52f9-56f1-8602-22e42993eaee",
+            "score": 0.016129032258064516
+          },
+          {
+            "document_id": "0fa78253-1bb7-591b-85db-f37ffafcea62",
+            "score": 0.015873015873015872
+          },
+          {
+            "document_id": "e5b91490-7adf-5570-9257-a0d9bacba3f1",
+            "score": 0.015625
+          },
+          {
+            "document_id": "42d6872c-49bf-5357-9d74-c8fe1169efcf",
+            "score": 0.015384615384615385
+          }
+        ]
+      },
+      "rationale": "The time belongs to the painting activity."
+    },
+    {
+      "direction": "th-th",
+      "expected": [],
+      "group": "pond",
+      "id": "pond-other",
+      "kind": "cross-tenant",
+      "rankings": {
+        "hybrid": [
+          {
+            "document_id": "6b515dce-e6bd-5e35-8fb0-e3c575adddee",
+            "score": 0.01639344262295082
+          },
+          {
+            "document_id": "f7e8904f-5eea-536b-986e-8771738a4cc5",
+            "score": 0.016129032258064516
+          },
+          {
+            "document_id": "8c049ee9-450c-56db-ba8e-95662c6dc1d1",
+            "score": 0.015873015873015872
+          },
+          {
+            "document_id": "021ca241-d1e9-55cb-a556-ff71217f7aef",
+            "score": 0.015625
+          },
+          {
+            "document_id": "89fa15c6-2d49-5418-91a3-2d7e105af5a3",
+            "score": 0.015384615384615385
+          }
+        ],
+        "keyword": [],
+        "vector": [
+          {
+            "document_id": "6b515dce-e6bd-5e35-8fb0-e3c575adddee",
+            "score": 0.01639344262295082
+          },
+          {
+            "document_id": "f7e8904f-5eea-536b-986e-8771738a4cc5",
+            "score": 0.016129032258064516
+          },
+          {
+            "document_id": "8c049ee9-450c-56db-ba8e-95662c6dc1d1",
+            "score": 0.015873015873015872
+          },
+          {
+            "document_id": "021ca241-d1e9-55cb-a556-ff71217f7aef",
+            "score": 0.015625
+          },
+          {
+            "document_id": "89fa15c6-2d49-5418-91a3-2d7e105af5a3",
+            "score": 0.015384615384615385
+          }
+        ]
+      },
+      "rationale": "The labelled source belongs exclusively to the other tenant."
+    },
+    {
+      "direction": "th-th",
+      "expected": [
+        "89fa15c6-2d49-5418-91a3-2d7e105af5a3"
+      ],
+      "group": "mint",
+      "id": "mint-th",
+      "kind": "near-duplicate",
+      "rankings": {
+        "hybrid": [
+          {
+            "document_id": "89fa15c6-2d49-5418-91a3-2d7e105af5a3",
+            "score": 0.01639344262295082
+          },
+          {
+            "document_id": "d2f5c8a6-6f9f-5c6c-ba17-7a27d9fc2af0",
+            "score": 0.016129032258064516
+          },
+          {
+            "document_id": "73e3ae26-715d-52fe-8311-e53a395f8534",
+            "score": 0.015873015873015872
+          },
+          {
+            "document_id": "f7e8904f-5eea-536b-986e-8771738a4cc5",
+            "score": 0.015625
+          },
+          {
+            "document_id": "6b515dce-e6bd-5e35-8fb0-e3c575adddee",
+            "score": 0.015384615384615385
+          }
+        ],
+        "keyword": [],
+        "vector": [
+          {
+            "document_id": "89fa15c6-2d49-5418-91a3-2d7e105af5a3",
+            "score": 0.01639344262295082
+          },
+          {
+            "document_id": "d2f5c8a6-6f9f-5c6c-ba17-7a27d9fc2af0",
+            "score": 0.016129032258064516
+          },
+          {
+            "document_id": "73e3ae26-715d-52fe-8311-e53a395f8534",
+            "score": 0.015873015873015872
+          },
+          {
+            "document_id": "f7e8904f-5eea-536b-986e-8771738a4cc5",
+            "score": 0.015625
+          },
+          {
+            "document_id": "6b515dce-e6bd-5e35-8fb0-e3c575adddee",
+            "score": 0.015384615384615385
+          }
+        ]
+      },
+      "rationale": "The nursery sets a Saturday limit for mint."
+    },
+    {
+      "direction": "en-th",
+      "expected": [
+        "89fa15c6-2d49-5418-91a3-2d7e105af5a3"
+      ],
+      "group": "mint",
+      "id": "mint-en",
+      "kind": "near-duplicate",
+      "rankings": {
+        "hybrid": [
+          {
+            "document_id": "2fa5f062-8130-5818-9a09-259df57f5cc2",
+            "score": 0.01639344262295082
+          },
+          {
+            "document_id": "7427d4ef-aa68-5d24-b460-b83f7b7bc928",
+            "score": 0.016129032258064516
+          },
+          {
+            "document_id": "327dd20b-2671-5138-b08a-bd7c40492bf4",
+            "score": 0.015873015873015872
+          },
+          {
+            "document_id": "6ef91544-4b9c-5ba1-9e3f-33293777de68",
+            "score": 0.015625
+          },
+          {
+            "document_id": "03cd303c-2be9-59e1-948f-e8512109939e",
+            "score": 0.015384615384615385
+          }
+        ],
+        "keyword": [],
+        "vector": [
+          {
+            "document_id": "2fa5f062-8130-5818-9a09-259df57f5cc2",
+            "score": 0.01639344262295082
+          },
+          {
+            "document_id": "7427d4ef-aa68-5d24-b460-b83f7b7bc928",
+            "score": 0.016129032258064516
+          },
+          {
+            "document_id": "327dd20b-2671-5138-b08a-bd7c40492bf4",
+            "score": 0.015873015873015872
+          },
+          {
+            "document_id": "6ef91544-4b9c-5ba1-9e3f-33293777de68",
+            "score": 0.015625
+          },
+          {
+            "document_id": "03cd303c-2be9-59e1-948f-e8512109939e",
+            "score": 0.015384615384615385
+          }
+        ]
+      },
+      "rationale": "The nursery sets a Saturday limit for mint."
+    },
+    {
+      "direction": "th-th",
+      "expected": [
+        "d3acc57d-103e-5593-92b3-9f6575e4664e"
+      ],
+      "group": "paper",
+      "id": "paper-th",
+      "kind": "paraphrase",
+      "rankings": {
+        "hybrid": [
+          {
+            "document_id": "d3acc57d-103e-5593-92b3-9f6575e4664e",
+            "score": 0.01639344262295082
+          },
+          {
+            "document_id": "b644874b-12f8-55d9-88ad-2603f2acdb45",
+            "score": 0.016129032258064516
+          },
+          {
+            "document_id": "9c2efb3b-f9e5-595f-be70-839c9d363be8",
+            "score": 0.015873015873015872
+          },
+          {
+            "document_id": "6a9629dc-9d8a-507d-8263-e1338dad411e",
+            "score": 0.015625
+          },
+          {
+            "document_id": "f5d4c684-82fd-5c5d-b755-3557a9764da2",
+            "score": 0.015384615384615385
+          }
+        ],
+        "keyword": [],
+        "vector": [
+          {
+            "document_id": "d3acc57d-103e-5593-92b3-9f6575e4664e",
+            "score": 0.01639344262295082
+          },
+          {
+            "document_id": "b644874b-12f8-55d9-88ad-2603f2acdb45",
+            "score": 0.016129032258064516
+          },
+          {
+            "document_id": "9c2efb3b-f9e5-595f-be70-839c9d363be8",
+            "score": 0.015873015873015872
+          },
+          {
+            "document_id": "6a9629dc-9d8a-507d-8263-e1338dad411e",
+            "score": 0.015625
+          },
+          {
+            "document_id": "f5d4c684-82fd-5c5d-b755-3557a9764da2",
+            "score": 0.015384615384615385
+          }
+        ]
+      },
+      "rationale": "The canal building notice identifies the classroom."
+    },
+    {
+      "direction": "en-th",
+      "expected": [
+        "d3acc57d-103e-5593-92b3-9f6575e4664e"
+      ],
+      "group": "paper",
+      "id": "paper-en",
+      "kind": "paraphrase",
+      "rankings": {
+        "hybrid": [
+          {
+            "document_id": "0469ca59-5070-564c-b60c-f7ba3edd8f7b",
+            "score": 0.01639344262295082
+          },
+          {
+            "document_id": "74613eea-1af2-52ab-9eff-b2f390b00fdc",
+            "score": 0.016129032258064516
+          },
+          {
+            "document_id": "d14ba8ee-5fde-58dc-aa11-36dbfe4daaf7",
+            "score": 0.015873015873015872
+          },
+          {
+            "document_id": "3cd5cff1-69d2-5ce3-91a1-8550a6aae8e9",
+            "score": 0.015625
+          },
+          {
+            "document_id": "46f33b6e-ff38-5b18-9b6c-dbfb2b576d40",
+            "score": 0.015384615384615385
+          }
+        ],
+        "keyword": [],
+        "vector": [
+          {
+            "document_id": "0469ca59-5070-564c-b60c-f7ba3edd8f7b",
+            "score": 0.01639344262295082
+          },
+          {
+            "document_id": "74613eea-1af2-52ab-9eff-b2f390b00fdc",
+            "score": 0.016129032258064516
+          },
+          {
+            "document_id": "d14ba8ee-5fde-58dc-aa11-36dbfe4daaf7",
+            "score": 0.015873015873015872
+          },
+          {
+            "document_id": "3cd5cff1-69d2-5ce3-91a1-8550a6aae8e9",
+            "score": 0.015625
+          },
+          {
+            "document_id": "46f33b6e-ff38-5b18-9b6c-dbfb2b576d40",
+            "score": 0.015384615384615385
+          }
+        ]
+      },
+      "rationale": "The canal building notice identifies the classroom."
+    },
+    {
+      "direction": "th-th",
+      "expected": [
+        "d2f5c8a6-6f9f-5c6c-ba17-7a27d9fc2af0"
+      ],
+      "group": "sage",
+      "id": "sage-th",
+      "kind": "near-duplicate",
+      "rankings": {
+        "hybrid": [
+          {
+            "document_id": "d2f5c8a6-6f9f-5c6c-ba17-7a27d9fc2af0",
+            "score": 0.01639344262295082
+          },
+          {
+            "document_id": "89fa15c6-2d49-5418-91a3-2d7e105af5a3",
+            "score": 0.016129032258064516
+          },
+          {
+            "document_id": "73e3ae26-715d-52fe-8311-e53a395f8534",
+            "score": 0.015873015873015872
+          },
+          {
+            "document_id": "f7e8904f-5eea-536b-986e-8771738a4cc5",
+            "score": 0.015625
+          },
+          {
+            "document_id": "6b515dce-e6bd-5e35-8fb0-e3c575adddee",
+            "score": 0.015384615384615385
+          }
+        ],
+        "keyword": [],
+        "vector": [
+          {
+            "document_id": "d2f5c8a6-6f9f-5c6c-ba17-7a27d9fc2af0",
+            "score": 0.01639344262295082
+          },
+          {
+            "document_id": "89fa15c6-2d49-5418-91a3-2d7e105af5a3",
+            "score": 0.016129032258064516
+          },
+          {
+            "document_id": "73e3ae26-715d-52fe-8311-e53a395f8534",
+            "score": 0.015873015873015872
+          },
+          {
+            "document_id": "f7e8904f-5eea-536b-986e-8771738a4cc5",
+            "score": 0.015625
+          },
+          {
+            "document_id": "6b515dce-e6bd-5e35-8fb0-e3c575adddee",
+            "score": 0.015384615384615385
+          }
+        ]
+      },
+      "rationale": "The sage limit differs from the mint limit."
+    },
+    {
+      "direction": "en-th",
+      "expected": [
+        "d2f5c8a6-6f9f-5c6c-ba17-7a27d9fc2af0"
+      ],
+      "group": "sage",
+      "id": "sage-en",
+      "kind": "near-duplicate",
+      "rankings": {
+        "hybrid": [
+          {
+            "document_id": "f7792bdd-c478-57e4-9f00-e5d940bfa51a",
+            "score": 0.01639344262295082
+          },
+          {
+            "document_id": "cf132e74-5956-51f2-ab74-41a23f10a5b3",
+            "score": 0.016129032258064516
+          },
+          {
+            "document_id": "55b1bfc8-59bb-59bc-9ccd-b11875f156c1",
+            "score": 0.015873015873015872
+          },
+          {
+            "document_id": "85a4d621-b201-51e3-a1dc-f6abd27a25b0",
+            "score": 0.015625
+          },
+          {
+            "document_id": "2fa5f062-8130-5818-9a09-259df57f5cc2",
+            "score": 0.015384615384615385
+          }
+        ],
+        "keyword": [],
+        "vector": [
+          {
+            "document_id": "f7792bdd-c478-57e4-9f00-e5d940bfa51a",
+            "score": 0.01639344262295082
+          },
+          {
+            "document_id": "cf132e74-5956-51f2-ab74-41a23f10a5b3",
+            "score": 0.016129032258064516
+          },
+          {
+            "document_id": "55b1bfc8-59bb-59bc-9ccd-b11875f156c1",
+            "score": 0.015873015873015872
+          },
+          {
+            "document_id": "85a4d621-b201-51e3-a1dc-f6abd27a25b0",
+            "score": 0.015625
+          },
+          {
+            "document_id": "2fa5f062-8130-5818-9a09-259df57f5cc2",
+            "score": 0.015384615384615385
+          }
+        ]
+      },
+      "rationale": "The sage limit differs from the mint limit."
+    },
+    {
+      "direction": "th-th",
+      "expected": [
+        "9c2efb3b-f9e5-595f-be70-839c9d363be8"
+      ],
+      "group": "basket",
+      "id": "basket-th",
+      "kind": "distractor",
+      "rankings": {
+        "hybrid": [
+          {
+            "document_id": "9c2efb3b-f9e5-595f-be70-839c9d363be8",
+            "score": 0.01639344262295082
+          },
+          {
+            "document_id": "6a9629dc-9d8a-507d-8263-e1338dad411e",
+            "score": 0.016129032258064516
+          },
+          {
+            "document_id": "b644874b-12f8-55d9-88ad-2603f2acdb45",
+            "score": 0.015873015873015872
+          },
+          {
+            "document_id": "d3acc57d-103e-5593-92b3-9f6575e4664e",
+            "score": 0.015625
+          },
+          {
+            "document_id": "f5d4c684-82fd-5c5d-b755-3557a9764da2",
+            "score": 0.015384615384615385
+          }
+        ],
+        "keyword": [],
+        "vector": [
+          {
+            "document_id": "9c2efb3b-f9e5-595f-be70-839c9d363be8",
+            "score": 0.01639344262295082
+          },
+          {
+            "document_id": "6a9629dc-9d8a-507d-8263-e1338dad411e",
+            "score": 0.016129032258064516
+          },
+          {
+            "document_id": "b644874b-12f8-55d9-88ad-2603f2acdb45",
+            "score": 0.015873015873015872
+          },
+          {
+            "document_id": "d3acc57d-103e-5593-92b3-9f6575e4664e",
+            "score": 0.015625
+          },
+          {
+            "document_id": "f5d4c684-82fd-5c5d-b755-3557a9764da2",
+            "score": 0.015384615384615385
+          }
+        ]
+      },
+      "rationale": "Basket weaving has its own class capacity."
+    },
+    {
+      "direction": "en-th",
+      "expected": [
+        "9c2efb3b-f9e5-595f-be70-839c9d363be8"
+      ],
+      "group": "basket",
+      "id": "basket-en",
+      "kind": "distractor",
+      "rankings": {
+        "hybrid": [
+          {
+            "document_id": "1f29c6ae-5b4f-5f36-90a1-6c0e5c01bc5c",
+            "score": 0.01639344262295082
+          },
+          {
+            "document_id": "6a67b71b-afce-5516-80f9-3db9d5f913f2",
+            "score": 0.016129032258064516
+          },
+          {
+            "document_id": "db18e11b-18e8-5d08-940b-0d8327e95fb0",
+            "score": 0.015873015873015872
+          },
+          {
+            "document_id": "3a73c44f-cd09-5f80-ac11-a4a57dca0ce3",
+            "score": 0.015625
+          },
+          {
+            "document_id": "eb1cdbf7-e519-5ca1-9fe2-9b68e5f6dc69",
+            "score": 0.015384615384615385
+          }
+        ],
+        "keyword": [],
+        "vector": [
+          {
+            "document_id": "1f29c6ae-5b4f-5f36-90a1-6c0e5c01bc5c",
+            "score": 0.01639344262295082
+          },
+          {
+            "document_id": "6a67b71b-afce-5516-80f9-3db9d5f913f2",
+            "score": 0.016129032258064516
+          },
+          {
+            "document_id": "db18e11b-18e8-5d08-940b-0d8327e95fb0",
+            "score": 0.015873015873015872
+          },
+          {
+            "document_id": "3a73c44f-cd09-5f80-ac11-a4a57dca0ce3",
+            "score": 0.015625
+          },
+          {
+            "document_id": "eb1cdbf7-e519-5ca1-9fe2-9b68e5f6dc69",
+            "score": 0.015384615384615385
+          }
+        ]
+      },
+      "rationale": "Basket weaving has its own class capacity."
+    },
+    {
+      "direction": "th-th",
+      "expected": [
+        "f7e8904f-5eea-536b-986e-8771738a4cc5"
+      ],
+      "group": "gloves",
+      "id": "gloves-th",
+      "kind": "paraphrase",
+      "rankings": {
+        "hybrid": [
+          {
+            "document_id": "f7e8904f-5eea-536b-986e-8771738a4cc5",
+            "score": 0.01639344262295082
+          },
+          {
+            "document_id": "89fa15c6-2d49-5418-91a3-2d7e105af5a3",
+            "score": 0.016129032258064516
+          },
+          {
+            "document_id": "d2f5c8a6-6f9f-5c6c-ba17-7a27d9fc2af0",
+            "score": 0.015873015873015872
+          },
+          {
+            "document_id": "73e3ae26-715d-52fe-8311-e53a395f8534",
+            "score": 0.015625
+          },
+          {
+            "document_id": "6b515dce-e6bd-5e35-8fb0-e3c575adddee",
+            "score": 0.015384615384615385
+          }
+        ],
+        "keyword": [],
+        "vector": [
+          {
+            "document_id": "f7e8904f-5eea-536b-986e-8771738a4cc5",
+            "score": 0.01639344262295082
+          },
+          {
+            "document_id": "89fa15c6-2d49-5418-91a3-2d7e105af5a3",
+            "score": 0.016129032258064516
+          },
+          {
+            "document_id": "d2f5c8a6-6f9f-5c6c-ba17-7a27d9fc2af0",
+            "score": 0.015873015873015872
+          },
+          {
+            "document_id": "73e3ae26-715d-52fe-8311-e53a395f8534",
+            "score": 0.015625
+          },
+          {
+            "document_id": "6b515dce-e6bd-5e35-8fb0-e3c575adddee",
+            "score": 0.015384615384615385
+          }
+        ]
+      },
+      "rationale": "The striped tent issues gloves to beach volunteers."
+    },
+    {
+      "direction": "th-th",
+      "expected": [
+        "23471f65-ecb0-5ea6-ab9f-e86ccf5769c1"
+      ],
+      "group": "bike",
+      "id": "bike-th",
+      "kind": "lexical",
+      "rankings": {
+        "hybrid": [
+          {
+            "document_id": "23471f65-ecb0-5ea6-ab9f-e86ccf5769c1",
+            "score": 0.01639344262295082
+          },
+          {
+            "document_id": "b644874b-12f8-55d9-88ad-2603f2acdb45",
+            "score": 0.016129032258064516
+          },
+          {
+            "document_id": "9c2efb3b-f9e5-595f-be70-839c9d363be8",
+            "score": 0.015873015873015872
+          },
+          {
+            "document_id": "020d1558-2558-51e3-8d83-325bc4d2f2e4",
+            "score": 0.015625
+          },
+          {
+            "document_id": "4b8ab341-58a7-5359-bb8d-9c9597a3b087",
+            "score": 0.015384615384615385
+          }
+        ],
+        "keyword": [],
+        "vector": [
+          {
+            "document_id": "23471f65-ecb0-5ea6-ab9f-e86ccf5769c1",
+            "score": 0.01639344262295082
+          },
+          {
+            "document_id": "b644874b-12f8-55d9-88ad-2603f2acdb45",
+            "score": 0.016129032258064516
+          },
+          {
+            "document_id": "9c2efb3b-f9e5-595f-be70-839c9d363be8",
+            "score": 0.015873015873015872
+          },
+          {
+            "document_id": "020d1558-2558-51e3-8d83-325bc4d2f2e4",
+            "score": 0.015625
+          },
+          {
+            "document_id": "4b8ab341-58a7-5359-bb8d-9c9597a3b087",
+            "score": 0.015384615384615385
+          }
+        ]
+      },
+      "rationale": "This is the deposit on a child's bicycle."
+    },
+    {
+      "direction": "en-en",
+      "expected": [],
+      "group": "glider",
+      "id": "unknown-glider",
+      "kind": "unknown",
+      "rankings": {
+        "hybrid": [
+          {
+            "document_id": "716b5c52-2723-5f51-98c0-e3c7b6991919",
+            "score": 0.01639344262295082
+          },
+          {
+            "document_id": "15e0ea17-88a3-5cd4-addb-2193e7a650c3",
+            "score": 0.016129032258064516
+          },
+          {
+            "document_id": "c312d2e6-2d0a-5823-b4cd-1026b0acf388",
+            "score": 0.015873015873015872
+          },
+          {
+            "document_id": "99d2d551-5a07-594a-8aeb-032209d5e09e",
+            "score": 0.015625
+          },
+          {
+            "document_id": "7137eb5d-4585-599f-8729-115795cdb85f",
+            "score": 0.015384615384615385
+          }
+        ],
+        "keyword": [],
+        "vector": [
+          {
+            "document_id": "716b5c52-2723-5f51-98c0-e3c7b6991919",
+            "score": 0.01639344262295082
+          },
+          {
+            "document_id": "15e0ea17-88a3-5cd4-addb-2193e7a650c3",
+            "score": 0.016129032258064516
+          },
+          {
+            "document_id": "c312d2e6-2d0a-5823-b4cd-1026b0acf388",
+            "score": 0.015873015873015872
+          },
+          {
+            "document_id": "99d2d551-5a07-594a-8aeb-032209d5e09e",
+            "score": 0.015625
+          },
+          {
+            "document_id": "7137eb5d-4585-599f-8729-115795cdb85f",
+            "score": 0.015384615384615385
+          }
+        ]
+      },
+      "rationale": "No glider club is listed."
+    },
+    {
+      "direction": "en-en",
+      "expected": [],
+      "group": "prism",
+      "id": "unknown-prism",
+      "kind": "unknown",
+      "rankings": {
+        "hybrid": [
+          {
+            "document_id": "6a67b71b-afce-5516-80f9-3db9d5f913f2",
+            "score": 0.01639344262295082
+          },
+          {
+            "document_id": "1aaba8cc-8cd3-5e81-bc97-eb98a070a801",
+            "score": 0.016129032258064516
+          },
+          {
+            "document_id": "978c6c7e-d53b-53be-ae7a-3355f2ce6b0d",
+            "score": 0.015873015873015872
+          },
+          {
+            "document_id": "b336823d-5946-50bd-b1cf-ad40f87a1e8c",
+            "score": 0.015625
+          },
+          {
+            "document_id": "d77dec1a-45ca-58e0-a869-3c182ee9bfb8",
+            "score": 0.015384615384615385
+          }
+        ],
+        "keyword": [],
+        "vector": [
+          {
+            "document_id": "6a67b71b-afce-5516-80f9-3db9d5f913f2",
+            "score": 0.01639344262295082
+          },
+          {
+            "document_id": "1aaba8cc-8cd3-5e81-bc97-eb98a070a801",
+            "score": 0.016129032258064516
+          },
+          {
+            "document_id": "978c6c7e-d53b-53be-ae7a-3355f2ce6b0d",
+            "score": 0.015873015873015872
+          },
+          {
+            "document_id": "b336823d-5946-50bd-b1cf-ad40f87a1e8c",
+            "score": 0.015625
+          },
+          {
+            "document_id": "d77dec1a-45ca-58e0-a869-3c182ee9bfb8",
+            "score": 0.015384615384615385
+          }
+        ]
+      },
+      "rationale": "None of the classes covers polishing prisms."
+    },
+    {
+      "direction": "th-th",
+      "expected": [],
+      "group": "raft",
+      "id": "unknown-raft",
+      "kind": "unknown",
+      "rankings": {
+        "hybrid": [
+          {
+            "document_id": "d2f5c8a6-6f9f-5c6c-ba17-7a27d9fc2af0",
+            "score": 0.01639344262295082
+          },
+          {
+            "document_id": "73e3ae26-715d-52fe-8311-e53a395f8534",
+            "score": 0.016129032258064516
+          },
+          {
+            "document_id": "8c049ee9-450c-56db-ba8e-95662c6dc1d1",
+            "score": 0.015873015873015872
+          },
+          {
+            "document_id": "89fa15c6-2d49-5418-91a3-2d7e105af5a3",
+            "score": 0.015625
+          },
+          {
+            "document_id": "027ab66f-2b5f-569e-86fc-092c7ab6935c",
+            "score": 0.015384615384615385
+          }
+        ],
+        "keyword": [],
+        "vector": [
+          {
+            "document_id": "d2f5c8a6-6f9f-5c6c-ba17-7a27d9fc2af0",
+            "score": 0.01639344262295082
+          },
+          {
+            "document_id": "73e3ae26-715d-52fe-8311-e53a395f8534",
+            "score": 0.016129032258064516
+          },
+          {
+            "document_id": "8c049ee9-450c-56db-ba8e-95662c6dc1d1",
+            "score": 0.015873015873015872
+          },
+          {
+            "document_id": "89fa15c6-2d49-5418-91a3-2d7e105af5a3",
+            "score": 0.015625
+          },
+          {
+            "document_id": "027ab66f-2b5f-569e-86fc-092c7ab6935c",
+            "score": 0.015384615384615385
+          }
+        ]
+      },
+      "rationale": "The corpus contains no bamboo raft rentals."
+    },
+    {
+      "direction": "th-th",
+      "expected": [],
+      "group": "mask",
+      "id": "unknown-mask",
+      "kind": "unknown",
+      "rankings": {
+        "hybrid": [
+          {
+            "document_id": "b644874b-12f8-55d9-88ad-2603f2acdb45",
+            "score": 0.01639344262295082
+          },
+          {
+            "document_id": "d3acc57d-103e-5593-92b3-9f6575e4664e",
+            "score": 0.016129032258064516
+          },
+          {
+            "document_id": "9c2efb3b-f9e5-595f-be70-839c9d363be8",
+            "score": 0.015873015873015872
+          },
+          {
+            "document_id": "23471f65-ecb0-5ea6-ab9f-e86ccf5769c1",
+            "score": 0.015625
+          },
+          {
+            "document_id": "f5d4c684-82fd-5c5d-b755-3557a9764da2",
+            "score": 0.015384615384615385
+          }
+        ],
+        "keyword": [],
+        "vector": [
+          {
+            "document_id": "b644874b-12f8-55d9-88ad-2603f2acdb45",
+            "score": 0.01639344262295082
+          },
+          {
+            "document_id": "d3acc57d-103e-5593-92b3-9f6575e4664e",
+            "score": 0.016129032258064516
+          },
+          {
+            "document_id": "9c2efb3b-f9e5-595f-be70-839c9d363be8",
+            "score": 0.015873015873015872
+          },
+          {
+            "document_id": "23471f65-ecb0-5ea6-ab9f-e86ccf5769c1",
+            "score": 0.015625
+          },
+          {
+            "document_id": "f5d4c684-82fd-5c5d-b755-3557a9764da2",
+            "score": 0.015384615384615385
+          }
+        ]
+      },
+      "rationale": "No dance masks are available for loan."
+    }
+  ],
+  "failures": [
+    {
+      "direction": "th-en",
+      "id": "wallet-th",
+      "mode": "hybrid",
+      "observed_first": "kites",
+      "outcome": "miss at 5",
+      "rank": null,
+      "rationale": "The replacement window is specific to rooftop passes."
+    },
+    {
+      "direction": "en-th",
+      "id": "kites-en",
+      "mode": "hybrid",
+      "observed_first": "register-123",
+      "outcome": "relevant below first",
+      "rank": 2,
+      "rationale": "The blue booth distributes repair paper."
+    },
+    {
+      "direction": "en-th",
+      "id": "pond-en",
+      "mode": "hybrid",
+      "observed_first": "lantern",
+      "outcome": "miss at 5",
+      "rank": null,
+      "rationale": "The time belongs to the painting activity."
+    },
+    {
+      "direction": "en-th",
+      "id": "mint-en",
+      "mode": "hybrid",
+      "observed_first": "loom",
+      "outcome": "miss at 5",
+      "rank": null,
+      "rationale": "The nursery sets a Saturday limit for mint."
+    },
+    {
+      "direction": "en-th",
+      "id": "paper-en",
+      "mode": "hybrid",
+      "observed_first": "register-207",
+      "outcome": "miss at 5",
+      "rank": null,
+      "rationale": "The canal building notice identifies the classroom."
+    },
+    {
+      "direction": "en-th",
+      "id": "sage-en",
+      "mode": "hybrid",
+      "observed_first": "register-234",
+      "outcome": "miss at 5",
+      "rank": null,
+      "rationale": "The sage limit differs from the mint limit."
+    },
+    {
+      "direction": "en-th",
+      "id": "basket-en",
+      "mode": "hybrid",
+      "observed_first": "register-085",
+      "outcome": "miss at 5",
+      "rank": null,
+      "rationale": "Basket weaving has its own class capacity."
+    },
+    {
+      "direction": "th-en",
+      "id": "wallet-th",
+      "mode": "vector",
+      "observed_first": "kites",
+      "outcome": "miss at 5",
+      "rank": null,
+      "rationale": "The replacement window is specific to rooftop passes."
+    },
+    {
+      "direction": "en-th",
+      "id": "kites-en",
+      "mode": "vector",
+      "observed_first": "register-123",
+      "outcome": "relevant below first",
+      "rank": 2,
+      "rationale": "The blue booth distributes repair paper."
+    },
+    {
+      "direction": "en-th",
+      "id": "pond-en",
+      "mode": "vector",
+      "observed_first": "lantern",
+      "outcome": "miss at 5",
+      "rank": null,
+      "rationale": "The time belongs to the painting activity."
+    },
+    {
+      "direction": "en-th",
+      "id": "mint-en",
+      "mode": "vector",
+      "observed_first": "loom",
+      "outcome": "miss at 5",
+      "rank": null,
+      "rationale": "The nursery sets a Saturday limit for mint."
+    },
+    {
+      "direction": "en-th",
+      "id": "paper-en",
+      "mode": "vector",
+      "observed_first": "register-207",
+      "outcome": "miss at 5",
+      "rank": null,
+      "rationale": "The canal building notice identifies the classroom."
+    },
+    {
+      "direction": "en-th",
+      "id": "sage-en",
+      "mode": "vector",
+      "observed_first": "register-234",
+      "outcome": "miss at 5",
+      "rank": null,
+      "rationale": "The sage limit differs from the mint limit."
+    },
+    {
+      "direction": "en-th",
+      "id": "basket-en",
+      "mode": "vector",
+      "observed_first": "register-085",
+      "outcome": "miss at 5",
+      "rank": null,
+      "rationale": "Basket weaving has its own class capacity."
+    },
+    {
+      "direction": "en-en",
+      "id": "wallet-en",
+      "mode": "keyword",
+      "observed_first": null,
+      "outcome": "miss at 5",
+      "rank": null,
+      "rationale": "The replacement window is specific to rooftop passes."
+    },
+    {
+      "direction": "th-en",
+      "id": "wallet-th",
+      "mode": "keyword",
+      "observed_first": null,
+      "outcome": "miss at 5",
+      "rank": null,
+      "rationale": "The replacement window is specific to rooftop passes."
+    },
+    {
+      "direction": "th-en",
+      "id": "lantern-th",
+      "mode": "keyword",
+      "observed_first": null,
+      "outcome": "miss at 5",
+      "rank": null,
+      "rationale": "The lodge notice gives the first sale date."
+    },
+    {
+      "direction": "en-en",
+      "id": "honey-en",
+      "mode": "keyword",
+      "observed_first": null,
+      "outcome": "miss at 5",
+      "rank": null,
+      "rationale": "Only the spring stall rate applies to this market."
+    },
+    {
+      "direction": "en-en",
+      "id": "jam-en",
+      "mode": "keyword",
+      "observed_first": null,
+      "outcome": "miss at 5",
+      "rank": null,
+      "rationale": "The jam and honey stalls have different rates."
+    },
+    {
+      "direction": "en-en",
+      "id": "parade-en",
+      "mode": "keyword",
+      "observed_first": null,
+      "outcome": "miss at 5",
+      "rank": null,
+      "rationale": "The shuttle notice gives a frequency rather than a sale date."
+    },
+    {
+      "direction": "en-en",
+      "id": "garden-en",
+      "mode": "keyword",
+      "observed_first": null,
+      "outcome": "miss at 5",
+      "rank": null,
+      "rationale": "The tin is designated for donations, not sales."
+    },
+    {
+      "direction": "en-en",
+      "id": "audio-en",
+      "mode": "keyword",
+      "observed_first": null,
+      "outcome": "miss at 5",
+      "rank": null,
+      "rationale": "The clocktower guide contains the language count."
+    },
+    {
+      "direction": "en-en",
+      "id": "rings-en",
+      "mode": "keyword",
+      "observed_first": null,
+      "outcome": "miss at 5",
+      "rank": null,
+      "rationale": "Only the duration of the class is requested."
+    },
+    {
+      "direction": "th-th",
+      "id": "kites-th",
+      "mode": "keyword",
+      "observed_first": null,
+      "outcome": "miss at 5",
+      "rank": null,
+      "rationale": "The blue booth distributes repair paper."
+    },
+    {
+      "direction": "en-th",
+      "id": "kites-en",
+      "mode": "keyword",
+      "observed_first": null,
+      "outcome": "miss at 5",
+      "rank": null,
+      "rationale": "The blue booth distributes repair paper."
+    },
+    {
+      "direction": "th-th",
+      "id": "pond-th",
+      "mode": "keyword",
+      "observed_first": null,
+      "outcome": "miss at 5",
+      "rank": null,
+      "rationale": "The time belongs to the painting activity."
+    },
+    {
+      "direction": "en-th",
+      "id": "pond-en",
+      "mode": "keyword",
+      "observed_first": null,
+      "outcome": "miss at 5",
+      "rank": null,
+      "rationale": "The time belongs to the painting activity."
+    },
+    {
+      "direction": "th-th",
+      "id": "mint-th",
+      "mode": "keyword",
+      "observed_first": null,
+      "outcome": "miss at 5",
+      "rank": null,
+      "rationale": "The nursery sets a Saturday limit for mint."
+    },
+    {
+      "direction": "en-th",
+      "id": "mint-en",
+      "mode": "keyword",
+      "observed_first": null,
+      "outcome": "miss at 5",
+      "rank": null,
+      "rationale": "The nursery sets a Saturday limit for mint."
+    },
+    {
+      "direction": "th-th",
+      "id": "paper-th",
+      "mode": "keyword",
+      "observed_first": null,
+      "outcome": "miss at 5",
+      "rank": null,
+      "rationale": "The canal building notice identifies the classroom."
+    },
+    {
+      "direction": "en-th",
+      "id": "paper-en",
+      "mode": "keyword",
+      "observed_first": null,
+      "outcome": "miss at 5",
+      "rank": null,
+      "rationale": "The canal building notice identifies the classroom."
+    },
+    {
+      "direction": "th-th",
+      "id": "sage-th",
+      "mode": "keyword",
+      "observed_first": null,
+      "outcome": "miss at 5",
+      "rank": null,
+      "rationale": "The sage limit differs from the mint limit."
+    },
+    {
+      "direction": "en-th",
+      "id": "sage-en",
+      "mode": "keyword",
+      "observed_first": null,
+      "outcome": "miss at 5",
+      "rank": null,
+      "rationale": "The sage limit differs from the mint limit."
+    },
+    {
+      "direction": "th-th",
+      "id": "basket-th",
+      "mode": "keyword",
+      "observed_first": null,
+      "outcome": "miss at 5",
+      "rank": null,
+      "rationale": "Basket weaving has its own class capacity."
+    },
+    {
+      "direction": "en-th",
+      "id": "basket-en",
+      "mode": "keyword",
+      "observed_first": null,
+      "outcome": "miss at 5",
+      "rank": null,
+      "rationale": "Basket weaving has its own class capacity."
+    },
+    {
+      "direction": "th-th",
+      "id": "gloves-th",
+      "mode": "keyword",
+      "observed_first": null,
+      "outcome": "miss at 5",
+      "rank": null,
+      "rationale": "The striped tent issues gloves to beach volunteers."
+    },
+    {
+      "direction": "th-th",
+      "id": "bike-th",
+      "mode": "keyword",
+      "observed_first": null,
+      "outcome": "miss at 5",
+      "rank": null,
+      "rationale": "This is the deposit on a child's bicycle."
+    },
+    {
+      "direction": "en-en",
+      "id": "wallet-other",
+      "mode": "hybrid",
+      "observed_first": "lockers",
+      "outcome": "no-answer returned hits",
+      "rank": null,
+      "rationale": "The labelled source belongs exclusively to the other tenant."
+    },
+    {
+      "direction": "en-en",
+      "id": "lantern-other",
+      "mode": "hybrid",
+      "observed_first": "register-402",
+      "outcome": "no-answer returned hits",
+      "rank": null,
+      "rationale": "The labelled source belongs exclusively to the other tenant."
+    },
+    {
+      "direction": "th-th",
+      "id": "kites-other",
+      "mode": "hybrid",
+      "observed_first": "umbrella",
+      "outcome": "no-answer returned hits",
+      "rank": null,
+      "rationale": "The labelled source belongs exclusively to the other tenant."
+    },
+    {
+      "direction": "th-th",
+      "id": "pond-other",
+      "mode": "hybrid",
+      "observed_first": "cloud",
+      "outcome": "no-answer returned hits",
+      "rank": null,
+      "rationale": "The labelled source belongs exclusively to the other tenant."
+    },
+    {
+      "direction": "en-en",
+      "id": "unknown-glider",
+      "mode": "hybrid",
+      "observed_first": "register-226",
+      "outcome": "no-answer returned hits",
+      "rank": null,
+      "rationale": "No glider club is listed."
+    },
+    {
+      "direction": "en-en",
+      "id": "unknown-prism",
+      "mode": "hybrid",
+      "observed_first": "register-194",
+      "outcome": "no-answer returned hits",
+      "rank": null,
+      "rationale": "None of the classes covers polishing prisms."
+    },
+    {
+      "direction": "th-th",
+      "id": "unknown-raft",
+      "mode": "hybrid",
+      "observed_first": "sage",
+      "outcome": "no-answer returned hits",
+      "rank": null,
+      "rationale": "The corpus contains no bamboo raft rentals."
+    },
+    {
+      "direction": "th-th",
+      "id": "unknown-mask",
+      "mode": "hybrid",
+      "observed_first": "bamboo",
+      "outcome": "no-answer returned hits",
+      "rank": null,
+      "rationale": "No dance masks are available for loan."
+    },
+    {
+      "direction": "en-en",
+      "id": "wallet-other",
+      "mode": "vector",
+      "observed_first": "lockers",
+      "outcome": "no-answer returned hits",
+      "rank": null,
+      "rationale": "The labelled source belongs exclusively to the other tenant."
+    },
+    {
+      "direction": "en-en",
+      "id": "lantern-other",
+      "mode": "vector",
+      "observed_first": "register-402",
+      "outcome": "no-answer returned hits",
+      "rank": null,
+      "rationale": "The labelled source belongs exclusively to the other tenant."
+    },
+    {
+      "direction": "th-th",
+      "id": "kites-other",
+      "mode": "vector",
+      "observed_first": "umbrella",
+      "outcome": "no-answer returned hits",
+      "rank": null,
+      "rationale": "The labelled source belongs exclusively to the other tenant."
+    },
+    {
+      "direction": "th-th",
+      "id": "pond-other",
+      "mode": "vector",
+      "observed_first": "cloud",
+      "outcome": "no-answer returned hits",
+      "rank": null,
+      "rationale": "The labelled source belongs exclusively to the other tenant."
+    },
+    {
+      "direction": "en-en",
+      "id": "unknown-glider",
+      "mode": "vector",
+      "observed_first": "register-226",
+      "outcome": "no-answer returned hits",
+      "rank": null,
+      "rationale": "No glider club is listed."
+    },
+    {
+      "direction": "en-en",
+      "id": "unknown-prism",
+      "mode": "vector",
+      "observed_first": "register-194",
+      "outcome": "no-answer returned hits",
+      "rank": null,
+      "rationale": "None of the classes covers polishing prisms."
+    },
+    {
+      "direction": "th-th",
+      "id": "unknown-raft",
+      "mode": "vector",
+      "observed_first": "sage",
+      "outcome": "no-answer returned hits",
+      "rank": null,
+      "rationale": "The corpus contains no bamboo raft rentals."
+    },
+    {
+      "direction": "th-th",
+      "id": "unknown-mask",
+      "mode": "vector",
+      "observed_first": "bamboo",
+      "outcome": "no-answer returned hits",
+      "rank": null,
+      "rationale": "No dance masks are available for loan."
+    }
+  ],
+  "fingerprints": {
+    "corpus": "17f2c797406f0d97858b6ca54b71751c3f947dcfd2d529c326b8571bcbd56ba9",
+    "dev": "1f3d28935a3a7c554921d2bef3939903a2d7c639d807cf3763c01980735da335",
+    "heldout": "bf8fad20465415816777285e70fbf80d9e47eabb1c36ac96ca2ae8e1e592a375"
+  },
+  "metrics": {
+    "hybrid": {
+      "en-en": {
+        "answerable": 8,
+        "cross_tenant_controls": 2,
+        "mrr_at_5": 1.0,
+        "no_answer": 4,
+        "no_answer_nonempty": 4,
+        "recall_at_5": 1.0
+      },
+      "en-th": {
+        "answerable": 6,
+        "cross_tenant_controls": 0,
+        "mrr_at_5": 0.08333333333333333,
+        "no_answer": 0,
+        "no_answer_nonempty": 0,
+        "recall_at_5": 0.16666666666666666
+      },
+      "overall": {
+        "answerable": 24,
+        "cross_tenant_controls": 4,
+        "mrr_at_5": 0.7291666666666666,
+        "no_answer": 8,
+        "no_answer_nonempty": 8,
+        "recall_at_5": 0.75
+      },
+      "th-en": {
+        "answerable": 2,
+        "cross_tenant_controls": 0,
+        "mrr_at_5": 0.5,
+        "no_answer": 0,
+        "no_answer_nonempty": 0,
+        "recall_at_5": 0.5
+      },
+      "th-th": {
+        "answerable": 8,
+        "cross_tenant_controls": 2,
+        "mrr_at_5": 1.0,
+        "no_answer": 4,
+        "no_answer_nonempty": 4,
+        "recall_at_5": 1.0
+      }
+    },
+    "keyword": {
+      "en-en": {
+        "answerable": 8,
+        "cross_tenant_controls": 2,
+        "mrr_at_5": 0.125,
+        "no_answer": 4,
+        "no_answer_nonempty": 0,
+        "recall_at_5": 0.125
+      },
+      "en-th": {
+        "answerable": 6,
+        "cross_tenant_controls": 0,
+        "mrr_at_5": 0.0,
+        "no_answer": 0,
+        "no_answer_nonempty": 0,
+        "recall_at_5": 0.0
+      },
+      "overall": {
+        "answerable": 24,
+        "cross_tenant_controls": 4,
+        "mrr_at_5": 0.041666666666666664,
+        "no_answer": 8,
+        "no_answer_nonempty": 0,
+        "recall_at_5": 0.041666666666666664
+      },
+      "th-en": {
+        "answerable": 2,
+        "cross_tenant_controls": 0,
+        "mrr_at_5": 0.0,
+        "no_answer": 0,
+        "no_answer_nonempty": 0,
+        "recall_at_5": 0.0
+      },
+      "th-th": {
+        "answerable": 8,
+        "cross_tenant_controls": 2,
+        "mrr_at_5": 0.0,
+        "no_answer": 4,
+        "no_answer_nonempty": 0,
+        "recall_at_5": 0.0
+      }
+    },
+    "vector": {
+      "en-en": {
+        "answerable": 8,
+        "cross_tenant_controls": 2,
+        "mrr_at_5": 1.0,
+        "no_answer": 4,
+        "no_answer_nonempty": 4,
+        "recall_at_5": 1.0
+      },
+      "en-th": {
+        "answerable": 6,
+        "cross_tenant_controls": 0,
+        "mrr_at_5": 0.08333333333333333,
+        "no_answer": 0,
+        "no_answer_nonempty": 0,
+        "recall_at_5": 0.16666666666666666
+      },
+      "overall": {
+        "answerable": 24,
+        "cross_tenant_controls": 4,
+        "mrr_at_5": 0.7291666666666666,
+        "no_answer": 8,
+        "no_answer_nonempty": 8,
+        "recall_at_5": 0.75
+      },
+      "th-en": {
+        "answerable": 2,
+        "cross_tenant_controls": 0,
+        "mrr_at_5": 0.5,
+        "no_answer": 0,
+        "no_answer_nonempty": 0,
+        "recall_at_5": 0.5
+      },
+      "th-th": {
+        "answerable": 8,
+        "cross_tenant_controls": 2,
+        "mrr_at_5": 1.0,
+        "no_answer": 4,
+        "no_answer_nonempty": 4,
+        "recall_at_5": 1.0
+      }
+    }
+  },
+  "model": "intfloat/multilingual-e5-small@614241f622f53c4eeff9890bdc4f31cfecc418b3:mean-l2-v1",
+  "semantic": true,
+  "split": "dev"
+}

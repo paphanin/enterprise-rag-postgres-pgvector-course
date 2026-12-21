@@ -1,0 +1,27 @@
+test_block_on_invalid_measurements (test_decision.TestDecision.test_block_on_invalid_measurements) ... ok
+test_gpu_can_be_rejected_independently (test_decision.TestDecision.test_gpu_can_be_rejected_independently) ... ok
+test_inclusive_thresholds_and_gpu_fp32_anchor (test_decision.TestDecision.test_inclusive_thresholds_and_gpu_fp32_anchor) ... ok
+test_median_of_pairs_not_ratio_of_medians (test_decision.TestDecision.test_median_of_pairs_not_ratio_of_medians) ... ok
+test_report_retains_raw_links_and_missing_telemetry (test_decision.TestDecision.test_report_retains_raw_links_and_missing_telemetry) ... ok
+test_capacity_and_expiry (test_dispatch.DispatchTests.test_capacity_and_expiry) ... ok
+test_error_and_recovery (test_dispatch.DispatchTests.test_error_and_recovery) ... ok
+test_invalid_configs (test_dispatch.DispatchTests.test_invalid_configs) ... ok
+test_out_of_order_consumers (test_dispatch.DispatchTests.test_out_of_order_consumers) ... ok
+test_related_demo_terms_are_closer (test_embeddings.DemoEmbeddingProviderTests.test_related_demo_terms_are_closer) ... ok
+test_returns_declared_dimension (test_embeddings.DemoEmbeddingProviderTests.test_returns_declared_dimension) ... ok
+test_vectors_are_normalized (test_embeddings.DemoEmbeddingProviderTests.test_vectors_are_normalized) ... ok
+test_load_limit_trace_and_error_denominator (test_load.LoadTests.test_load_limit_trace_and_error_denominator) ... ok
+test_loopback_only (test_load.LoadTests.test_loopback_only) ... ok
+test_nearest_rank (test_load.LoadTests.test_nearest_rank) ... ok
+test_directions_and_translations_match_actual_sources (test_quality.CorpusTests.test_directions_and_translations_match_actual_sources) ... ok
+test_source_splits_controls_and_label_ownership (test_quality.CorpusTests.test_source_splits_controls_and_label_ownership) ... ok
+test_unique_balanced_and_reproducible (test_quality.CorpusTests.test_unique_balanced_and_reproducible) ... ok
+test_changed_first_mismatch_and_regression (test_quality.MetricTests.test_changed_first_mismatch_and_regression) ... ok
+test_fixed_sweep_does_not_reward_no_answers_or_promote_demo (test_quality.MetricTests.test_fixed_sweep_does_not_reward_no_answers_or_promote_demo) ... ok
+test_rank_before_cutoff_multiple_labels_and_misses (test_quality.MetricTests.test_rank_before_cutoff_multiple_labels_and_misses) ... ok
+test_rejects_wrong_owner_content_and_nonfinite_score (test_quality.MetricTests.test_rejects_wrong_owner_content_and_nonfinite_score) ... ok
+
+----------------------------------------------------------------------
+Ran 22 tests in 0.447s
+
+OK

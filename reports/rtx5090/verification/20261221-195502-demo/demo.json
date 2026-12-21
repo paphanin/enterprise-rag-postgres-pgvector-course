@@ -1,0 +1,40 @@
+{
+    "started":  "2026-12-21T19:55:02.1678100+07:00",
+    "commands":  [
+                     {
+                         "ok":  true,
+                         "command":  "up",
+                         "at":  "2026-12-21T19:55:38.2842850+07:00"
+                     },
+                     {
+                         "ok":  true,
+                         "command":  "smoke",
+                         "at":  "2026-12-21T19:55:40.9586024+07:00"
+                     },
+                     {
+                         "ok":  true,
+                         "command":  "metrics",
+                         "at":  "2026-12-21T19:55:45.0005389+07:00"
+                     },
+                     {
+                         "ok":  true,
+                         "command":  "backup",
+                         "at":  "2026-12-21T19:55:49.0175061+07:00"
+                     },
+                     {
+                         "ok":  true,
+                         "command":  "restore-test",
+                         "at":  "2026-12-21T19:56:16.0666473+07:00"
+                     },
+                     {
+                         "ok":  true,
+                         "command":  "down",
+                         "at":  "2026-12-21T19:56:21.7585446+07:00"
+                     }
+                 ],
+    "passed":  true,
+    "retained_after_down":  true,
+    "test_volume_removed":  true,
+    "dump_bytes":  18256,
+    "finished":  "2026-12-21T19:56:30.5196897+07:00"
+}
